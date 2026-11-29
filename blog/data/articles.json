@@ -1,5 +1,39 @@
 [
   {
+    "slug": "ataques-com-agentes-de-ia",
+    "url": "blog/ataques-com-agentes-de-ia/",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "title": "Ataques com agentes de IA: o alerta da Microsoft para empresas",
+    "description": "Ataques com agentes de IA já miram empresas: veja o que a Microsoft revelou sobre o ARTEX, os números das campanhas e o roteiro para proteger seu negócio hoje.",
+    "category": "Agentes e Automacao",
+    "tags": [
+      "ataques com agentes de ia",
+      "artex microsoft",
+      "segurança de agentes de ia",
+      "ciberataque com inteligência artificial",
+      "como proteger empresa de ataque hacker com ia",
+      "chaves de api expostas no github",
+      "storm-0940 connectwise",
+      "lgpd incidente de segurança prazo"
+    ],
+    "image": "img/blog/ataques-com-agentes-de-ia-hero.webp",
+    "og": "img/blog/og-ataques-com-agentes-de-ia.jpg",
+    "wordcount": 2460,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "Microsoft Threat Intelligence, What defenders need to know about ARTEX, 25/11/2026: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "Microsoft Security Research e Threat Intelligence, Storm-0940 e ConnectWise, 21/10/2026: https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+      "Microsoft Threat Intelligence, Threat actors use agentic AI tooling to find and abuse exposed secrets, 05/11/2026: https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
+      "Microsoft Threat Intelligence, ARTEX abuse expands as cybercriminals target financial sector, 06/11/2026: https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
+      "Microsoft Security Research, The risks of device code authentication for AI coding agents, 17/11/2026: https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
+      "The Neuron, Everything That Happened in AI Today, 27/11/2026: https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/",
+      "Reuters, AI agents used in five cyber attacks, Switzerland government says, 26/11/2026: https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/",
+      "ANPD, Comunicação de incidente de segurança: https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis"
+    ]
+  },
+  {
     "slug": "marco-legal-da-ia-empresas",
     "url": "blog/marco-legal-da-ia-empresas/",
     "date": "2026-11-28",

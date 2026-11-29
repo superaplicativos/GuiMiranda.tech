@@ -97,5 +97,16 @@
     "status": "publicada",
     "slug": "marco-legal-da-ia-empresas",
     "publicada_em": "2026-11-28"
+  },
+  {
+    "id": "2026-11-29-ataques-agentes-ia-artex",
+    "adicionada_em": "2026-11-29",
+    "noticia": "Microsoft publica guia sobre o ARTEX (25/11), framework de agentes de IA usado por grupos ligados a Estados e criminosos para automatizar ciberataques, após relatórios sobre Storm-0940/ConnectWise (21/10), caça a segredos no GitHub (05/11) e Storm-3358 no setor financeiro (06/11); Reuters relata 5 ataques com agentes de IA na Suíça (26/11)",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+    "observacao": "Angulo: o que muda para PMEs, números das campanhas, roteiro de defesa em 8 passos e prazo de comunicação à ANPD",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "ataques-com-agentes-de-ia",
+    "publicada_em": "2026-11-29"
   }
 ]
