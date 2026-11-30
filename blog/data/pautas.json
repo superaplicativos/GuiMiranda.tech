@@ -108,5 +108,16 @@
     "status": "publicada",
     "slug": "ataques-com-agentes-de-ia",
     "publicada_em": "2026-11-29"
+  },
+  {
+    "id": "2026-11-30-cloudflare-search-for-agents",
+    "adicionada_em": "2026-11-30",
+    "noticia": "Cloudflare lança o Search for Agents (25/11): um botão no painel indexa o site via AI Search e publica busca em /.well-known/search para agentes de IA, com trechos em Markdown; cobrança do AI Search começa em 1º/12",
+    "link": "https://www.techzine.eu/news/applications/146069/cloudflare-makes-websites-searchable-for-ai-agents/",
+    "observacao": "Angulo: o que muda no SEO, AEO e GEO, custos, adoção real e passo a passo para ativar com segurança",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "cloudflare-search-for-agents",
+    "publicada_em": "2026-11-30"
   }
 ]

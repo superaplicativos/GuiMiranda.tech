@@ -1,5 +1,38 @@
 [
   {
+    "slug": "cloudflare-search-for-agents",
+    "url": "blog/cloudflare-search-for-agents/",
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "title": "Cloudflare Search for Agents: prepare seu site para agentes de IA",
+    "description": "Cloudflare Search for Agents deixa agentes de IA pesquisarem seu site com um clique. Veja como funciona, quanto custa e se vale ativar no seu negócio agora.",
+    "category": "SEO, AEO e Presenca Digital",
+    "tags": [
+      "cloudflare search for agents",
+      "busca para agentes de ia",
+      "como preparar site para agentes de ia",
+      "well-known search cloudflare",
+      "cloudflare ai search preço",
+      "otimização para agentes de ia",
+      "aeo e geo para sites",
+      "markdown for agents cloudflare"
+    ],
+    "image": "img/blog/cloudflare-search-for-agents-hero.webp",
+    "og": "img/blog/og-cloudflare-search-for-agents.jpg",
+    "wordcount": 2490,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "Cloudflare Blog, Search for Agents, 25/11/2026: https://blog.cloudflare.com/search-for-agents/",
+      "Cloudflare Docs, AI Search: Search for Agents: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
+      "Cloudflare Docs, AI Search limits and pricing: https://developers.cloudflare.com/ai-search/platform/limits-pricing/",
+      "Techzine Global, Cloudflare makes websites searchable for AI agents, 26/11/2026: https://www.techzine.eu/news/applications/146069/cloudflare-makes-websites-searchable-for-ai-agents/",
+      "The Machine Herald, Cloudflare Launches Search for Agents, 27/11/2026: https://machineherald.io/article/2026-11/27-cloudflare-launches-search-for-agents-giving-every-zone-a-toggle-for-automatic-ai-search-indexing-and-a-query-method-endpoint/",
+      "Searchable, Cloudflare Search for Agents: Cost and Adoption Data, 27/11/2026: https://www.searchable.com/blog/cloudflare-search-for-agents",
+      "The Backroom Tech, Cloudflare adds one-click website search for AI agents, 29/11/2026: https://thebackroomtech.com/cloudflare-search-for-agents-toggle/"
+    ]
+  },
+  {
     "slug": "ataques-com-agentes-de-ia",
     "url": "blog/ataques-com-agentes-de-ia/",
     "date": "2026-11-29",
