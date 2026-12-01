@@ -1,5 +1,36 @@
 [
   {
+    "slug": "anthropic-adia-proximo-modelo",
+    "url": "blog/anthropic-adia-proximo-modelo/",
+    "date": "2026-12-01",
+    "updated": "2026-12-01",
+    "title": "Anthropic adia próximo modelo: o que muda para empresas",
+    "description": "A Anthropic adia o próximo modelo de IA e pede leis para frear a fronteira, e a OpenAI propõe limites. Veja o que muda para empresas e como se preparar já.",
+    "category": "IA e Vibe Coding",
+    "tags": [
+      "anthropic adia próximo modelo",
+      "anthropic adia treinamento de ia",
+      "dario amodei pace the frontier",
+      "openai limites para superinteligência",
+      "regulação de ia de fronteira",
+      "o que muda para empresas com regulação de ia",
+      "estratégia de ia com mais de um fornecedor",
+      "segurança e alinhamento de ia"
+    ],
+    "image": "img/blog/anthropic-adia-proximo-modelo-hero.webp",
+    "og": "img/blog/og-anthropic-adia-proximo-modelo.jpg",
+    "wordcount": 2486,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "TechCrunch, Anthropic delays its next AI model as Amodei calls for laws to slow the frontier, 30/11/2026: https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "Dario Amodei, We Must Pace the Frontier, Part 2, 30/11/2026: https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "OpenAI, People must remain in control of the future, 30/11/2026: https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "Vanja, OpenAI and Amodei, same day: people must stay in control, 30/11/2026: https://vanja.io/people-in-control/",
+      "Axios, Anthropic CEO details AI training delay as OpenAI echoes calls for guardrails, 30/11/2026: https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+    ]
+  },
+  {
     "slug": "cloudflare-search-for-agents",
     "url": "blog/cloudflare-search-for-agents/",
     "date": "2026-11-30",
