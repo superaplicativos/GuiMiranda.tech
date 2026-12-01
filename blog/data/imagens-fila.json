@@ -4,8 +4,9 @@
     "prompt": "Cinematic wide shot of a vast futuristic AI research laboratory at night, at the center a colossal glowing spherical computing core pulsing with violet and cyan energy, held still inside concentric rings of light and a transparent protective barrier, a large glowing hourglass of light hovering above it suggesting a deliberate pause, small silhouettes of engineers standing on a catwalk observing in awe, volumetric fog, dramatic rim lighting, reflective glossy floor, sense of immense power held under careful control, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "Anthropic adia o próximo modelo",
     "og_sub": "O que muda para empresas",
-    "status": "pendente",
-    "tentativas": 0
+    "status": "gerada",
+    "tentativas": 1,
+    "gerada_em": "2026-12-01T06:05:53-03:00"
   },
   {
     "slug": "cloudflare-search-for-agents",
