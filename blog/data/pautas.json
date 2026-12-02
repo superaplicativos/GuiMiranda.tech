@@ -130,5 +130,16 @@
     "status": "publicada",
     "slug": "anthropic-adia-proximo-modelo",
     "publicada_em": "2026-12-01"
+  },
+  {
+    "id": "2026-12-02-cursor-grok-build",
+    "adicionada_em": "2026-12-02",
+    "noticia": "SpaceXSI transforma o Cursor no app desktop do Grok Build (30/11): editor, sessões e modelos de terceiros seguem funcionando, Agents Window reescrita para centenas de agentes em paralelo e menção @Build nas integrações a partir de 7/12",
+    "link": "https://grok.com/news/cursor-is-now-grok-build",
+    "observacao": "Angulo: o que muda para empresas que fazem vibe coding com o Cursor, modelos, preços, riscos de dependência, LGPD e checklist da semana",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "cursor-vira-grok-build",
+    "publicada_em": "2026-12-02"
   }
 ]
