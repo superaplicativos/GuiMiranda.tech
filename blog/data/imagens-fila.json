@@ -1,5 +1,13 @@
 [
   {
+    "slug": "amazon-ergo-modelo-aberto",
+    "prompt": "Cinematic wide shot of a colossal futuristic data center at night, at the center a giant glowing crystalline core of violet light cracking open and releasing thousands of luminous fragments that stream outward like a river of light into endless rows of server racks and floating holographic code panels, small silhouettes of engineers on a glass walkway looking up in awe, the sense of something powerful being set free and shared with the world, volumetric fog, dramatic rim lighting in violet and cyan, reflective floor, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
+    "og_titulo": "Amazon Ergo",
+    "og_sub": "O modelo aberto da Amazon vale para sua empresa?",
+    "status": "pendente",
+    "tentativas": 0
+  },
+  {
     "slug": "cursor-vira-grok-build",
     "prompt": "Cinematic wide shot of a futuristic software studio at night, at the center a large glowing translucent cube of light breaking apart and transforming into a vast constellation of floating holographic code windows, hundreds of small luminous robotic agents working in parallel on the windows like a swarm, a lone developer silhouette standing on a reflective floor orchestrating them with raised hands, volumetric fog, dramatic rim lighting in violet and cyan, a sense of a major transformation and immense parallel power, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "Cursor vira Grok Build",

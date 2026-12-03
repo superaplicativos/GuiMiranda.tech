@@ -1,5 +1,36 @@
 [
   {
+    "slug": "amazon-ergo-modelo-aberto",
+    "url": "blog/amazon-ergo-modelo-aberto/",
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "title": "Amazon Ergo: o modelo aberto da Amazon vale para sua empresa?",
+    "description": "Amazon Ergo é o 1º modelo aberto da Amazon: 1,1 tri de parâmetros, US$ 1 por milhão de tokens. Veja preço, licença, LGPD e quando vale para sua empresa.",
+    "category": "IA e Vibe Coding",
+    "tags": [
+      "amazon ergo",
+      "amazon ergo o que é",
+      "amazon ergo preço bedrock",
+      "modelo aberto da amazon",
+      "amazon ergo licença",
+      "amazon ergo lgpd brasil",
+      "ergo vs kimi k3.1",
+      "modelo de pesos abertos para programação",
+      "agentes de código com ia"
+    ],
+    "image": "img/blog/amazon-ergo-modelo-aberto-hero.webp",
+    "og": "img/blog/og-amazon-ergo-modelo-aberto.jpg",
+    "wordcount": 2493,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "Hugging Face, Amazon-FMR/Ergo (cartão oficial do modelo), 01/12/2026: https://huggingface.co/Amazon-FMR/Ergo",
+      "DEV Community, Amazon Ergo on Bedrock: AWS's First Open-Weight Model, Price, Regions, Licence, 12/2026: https://dev.to/damogallagher/amazon-ergo-on-bedrock-awss-first-open-weight-model-price-regions-licence-379b",
+      "BERI, Amazon Prices Ergo at $1/$3 per Million Tokens on Bedrock, 12/2026: https://www.beri.net/article/amazon-ergo-open-weight-model-1-1t-moe-bedrock-pricing-license-20m-clause-cross-region-only-benchmarks-vs-kimi-k3-1-opus-5-5",
+      "PPC Land, Amazon makes its 1.1 trillion-parameter Ergo model free to download, 12/2026: https://ppc.land/amazon-makes-its-1-1-trillion-parameter-ergo-model-free-to-download/"
+    ]
+  },
+  {
     "slug": "cursor-vira-grok-build",
     "url": "blog/cursor-vira-grok-build/",
     "date": "2026-12-02",

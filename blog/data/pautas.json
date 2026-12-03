@@ -141,5 +141,16 @@
     "status": "publicada",
     "slug": "cursor-vira-grok-build",
     "publicada_em": "2026-12-02"
+  },
+  {
+    "id": "2026-12-03-amazon-ergo",
+    "adicionada_em": "2026-12-03",
+    "noticia": "Amazon lança o Ergo (01/12, re:Invent), primeiro modelo de pesos abertos da empresa: 1,1 trilhão de parâmetros (55 bi ativos), contexto de 1 milhão de tokens, foco em programação e agentes, US$ 1/US$ 3 por milhão de tokens no Bedrock, licença com cláusula de US$ 20 milhões para quem oferece o modelo como serviço",
+    "link": "https://huggingface.co/Amazon-FMR/Ergo",
+    "observacao": "Angulo: preço, licença, desempenho real, LGPD no Brasil (Bedrock só entre regiões) e roteiro de teste em 7 passos",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "amazon-ergo-modelo-aberto",
+    "publicada_em": "2026-12-03"
   }
 ]
