@@ -152,5 +152,16 @@
     "status": "publicada",
     "slug": "amazon-ergo-modelo-aberto",
     "publicada_em": "2026-12-03"
+  },
+  {
+    "id": "2026-12-04-chatgpt-dots-plus",
+    "adicionada_em": "2026-12-04",
+    "noticia": "OpenAI leva os dots, agentes de IA pessoais e sempre ativos do ChatGPT, ao plano Plus no mundo todo e ao EEE, Reino Unido e Suíça (02/12): Plus, Pro, Business e Enterprise (ativado por padrão, grátis até 13/01/2027), Central de Privacidade dos dots, novo app móvel e Wallet só nos EUA",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "observacao": "Angulo: o que os dots fazem, planos e limites, compras, riscos de segurança e LGPD, comparativo com automação tradicional e roteiro de 7 passos para empresas",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "chatgpt-dots-agentes-de-ia",
+    "publicada_em": "2026-12-04"
   }
 ]

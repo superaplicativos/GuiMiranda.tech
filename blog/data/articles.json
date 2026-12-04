@@ -1,5 +1,37 @@
 [
   {
+    "slug": "chatgpt-dots-agentes-de-ia",
+    "url": "blog/chatgpt-dots-agentes-de-ia/",
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "title": "ChatGPT Dots chega ao Plus: o que muda para sua empresa",
+    "description": "ChatGPT Dots chegou ao Plus no mundo todo: agentes de IA que trabalham sozinhos. Veja o que fazem, planos, limites, riscos de LGPD e como usar na empresa.",
+    "category": "Agentes e Automacao",
+    "tags": [
+      "chatgpt dots",
+      "dots do chatgpt o que é",
+      "chatgpt dots plus",
+      "agentes de ia do chatgpt",
+      "chatgpt dots brasil",
+      "chatgpt dots lgpd",
+      "chatgpt wallet",
+      "agente de ia pessoal para executivos",
+      "como usar dots no chatgpt"
+    ],
+    "image": "img/blog/chatgpt-dots-agentes-de-ia-hero.webp",
+    "og": "img/blog/og-chatgpt-dots-agentes-de-ia.jpg",
+    "wordcount": 2475,
+    "readingtime": 13,
+    "trend": "hot",
+    "fontes": [
+      "OpenAI, Bringing dots to more people in ChatGPT, 02/12/2026: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "OpenAI, Apresentando os dots (lançamento), 29/09/2026: https://openai.com/pt-BR/index/introducing-dots/",
+      "9to5Mac, OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability, 02/12/2026: https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
+      "Relevant Audience, ChatGPT dots reach Plus worldwide; ads not ruled out, 04/12/2026: https://www.relevantaudience.com/ai/chatgpt-dots-plus-worldwide-eea-uk-ads/",
+      "Showmetech, OpenAI lança ChatGPT Wallet para compras com agentes de IA, 14/11/2026: https://www.showmetech.com.br/openai-lanca-chatgpt-wallet-para-compras-com-agentes-de-ia/"
+    ]
+  },
+  {
     "slug": "amazon-ergo-modelo-aberto",
     "url": "blog/amazon-ergo-modelo-aberto/",
     "date": "2026-12-03",
