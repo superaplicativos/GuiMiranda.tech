@@ -1,5 +1,36 @@
 [
   {
+    "slug": "cliques-de-ia-no-search-console",
+    "url": "blog/cliques-de-ia-no-search-console/",
+    "date": "2026-12-05",
+    "updated": "2026-12-05",
+    "title": "Search Console mostra cliques de IA: como medir o AI Mode",
+    "description": "Search Console agora mostra cliques de IA do AI Overviews e do AI Mode. Veja como ver os dados, ler o CTR sem erro e aumentar o tráfego vindo da IA do Google.",
+    "category": "SEO, AEO e Presenca Digital",
+    "tags": [
+      "cliques de ia no search console",
+      "search console ai overviews",
+      "search console ai mode",
+      "como ver cliques do ai overviews",
+      "relatório de ia generativa search console",
+      "ctr do ai overviews",
+      "core update dezembro 2026",
+      "geo e aeo para empresas",
+      "tráfego da ia do google"
+    ],
+    "image": "img/blog/cliques-de-ia-no-search-console-hero.webp",
+    "og": "img/blog/og-cliques-de-ia-no-search-console.jpg",
+    "wordcount": 2489,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "Google, anúncio de atualizações do Search Console e Favoritos, 01/12/2026: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "The Next Web, Google's Search Console now shows clicks from AI Overviews and AI Mode, 02/12/2026: https://thenextweb.com/news/google-search-console-ai-clicks-favorites",
+      "TechRepublic, Google Reveals AI Overviews and AI Mode Clicks: What It Means for Businesses, 03/12/2026: https://www.techrepublic.com/article/news-google-ai-overviews-ai-mode-click-data/",
+      "Search Engine Journal, Google Announces December 2026 Core Update Ahead Of Rollout, 24/11/2026: https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+    ]
+  },
+  {
     "slug": "chatgpt-dots-agentes-de-ia",
     "url": "blog/chatgpt-dots-agentes-de-ia/",
     "date": "2026-12-04",

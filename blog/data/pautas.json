@@ -163,5 +163,16 @@
     "status": "publicada",
     "slug": "chatgpt-dots-agentes-de-ia",
     "publicada_em": "2026-12-04"
+  },
+  {
+    "id": "2026-12-05-search-console-cliques-ia",
+    "adicionada_em": "2026-12-05",
+    "noticia": "Google passa a mostrar no Search Console, desde 01/12/2026, cliques e CTR do AI Overviews e do AI Mode no relatório de IA generativa, para sites do mundo todo, além de grupos de consultas de IA, participação de impressões de IA e Favoritos; core update de dezembro pré-anunciado em 24/11 com foco em perguntas longas e complexas",
+    "link": "https://thenextweb.com/news/google-search-console-ai-clicks-favorites",
+    "observacao": "Angulo: como o empresario mede o trafego vindo da IA do Google, le o dado sem erro e aumenta os cliques de IA",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "cliques-de-ia-no-search-console",
+    "publicada_em": "2026-12-05"
   }
 ]
