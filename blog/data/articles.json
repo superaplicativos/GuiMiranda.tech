@@ -1,5 +1,40 @@
 [
   {
+    "slug": "chatbot-com-atendimento-humano",
+    "url": "blog/chatbot-com-atendimento-humano/",
+    "date": "2026-12-06",
+    "updated": "2026-12-06",
+    "title": "Chatbot com atendimento humano: novo SAC e a lei da Califórnia",
+    "description": "Chatbot com atendimento humano virou regra: o novo decreto do SAC exige pessoa real das 8h às 20h e a Califórnia, resposta em 15 minutos. Veja como se adequar.",
+    "category": "Juridico, LGPD e Direito Digital",
+    "tags": [
+      "chatbot com atendimento humano",
+      "novo decreto do SAC",
+      "decreto 13.135/2026",
+      "IA no SAC",
+      "lei AB 1609 Califórnia",
+      "atendimento humano das 8h às 20h",
+      "chatbot precisa avisar que é IA",
+      "transbordo para atendente humano",
+      "regras do SAC 2026"
+    ],
+    "image": "img/blog/chatbot-com-atendimento-humano-hero.webp",
+    "og": "img/blog/og-chatbot-com-atendimento-humano.jpg",
+    "wordcount": 2475,
+    "readingtime": 13,
+    "trend": "hot",
+    "fontes": [
+      "Mahrouyan Law, California Enacts AB 1609: What the New Human Customer-Service and Chatbot Rules Actually Require, 30/09/2026: https://mahrolaw.com/insights/california-ab-1609-chatbot-human-customer-service-law",
+      "CalMatters Digital Democracy, AB 1609: Customer service chatbots (texto e histórico da lei): https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1609",
+      "Quarles & Brady, Please Hold (For No Longer Than Fifteen Minutes): New Customer Service Requirements for AI Chatbots, 17/09/2026: https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots",
+      "Ulti, Atendimento humano no SAC: o que muda nas novas regras, 02/11/2026: https://ulti.com.br/noticias/atendimento-humano-sac-novas-regras-2026/",
+      "Jurídico Ágil, IA no SAC: o que o Decreto 13.135/2026 permite, 21/10/2026: https://juridicoagil.com/blog/ia-no-sac-decreto-13135",
+      "InHouse, Atendimento humano e inteligência artificial: novas regras do SAC, 27/10/2026: https://www.inhouse.com.br/atendimento-humano-inteligencia-artificial-sac/",
+      "Cientistas Digitais, Decreto do SAC em vigor: chatbot sim, humano das 8h às 20h, 03/11/2026: https://cientistasdigitais.com/negocios-digitais/decreto-sac-13135-chatbot-atendimento-humano",
+      "Planalto, Decreto nº 13.135/2026 (texto oficial): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13135.htm"
+    ]
+  },
+  {
     "slug": "cliques-de-ia-no-search-console",
     "url": "blog/cliques-de-ia-no-search-console/",
     "date": "2026-12-05",

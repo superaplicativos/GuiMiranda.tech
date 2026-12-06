@@ -174,5 +174,16 @@
     "status": "publicada",
     "slug": "cliques-de-ia-no-search-console",
     "publicada_em": "2026-12-05"
+  },
+  {
+    "id": "2026-12-06-chatbot-atendimento-humano",
+    "adicionada_em": "2026-12-06",
+    "noticia": "Califórnia: lei AB 1609 (sancionada em 28/09/2026) passa a valer em 1º/01/2027 e obriga grandes empresas a avisar que o chatbot é IA e a conectar o cliente a um humano em até 15 minutos; no Brasil, o novo decreto do SAC (Decreto 13.135/2026) está em vigor desde 02/11/2026 e exige atendimento humano das 8h às 20h",
+    "link": "https://mahrolaw.com/insights/california-ab-1609-chatbot-human-customer-service-law",
+    "observacao": "Angulo: chatbot com atendimento humano virou obrigação; comparativo Brasil x Califórnia e roteiro de adequação em 7 passos",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "chatbot-com-atendimento-humano",
+    "publicada_em": "2026-12-06"
   }
 ]
