@@ -1,5 +1,42 @@
 [
   {
+    "slug": "muse-da-meta-no-brasil",
+    "url": "blog/muse-da-meta-no-brasil/",
+    "date": "2026-12-07",
+    "updated": "2026-12-07",
+    "title": "Muse da Meta no Brasil: como sua empresa entra no agente de IA",
+    "description": "Muse da Meta no Brasil chegou ao WhatsApp com mais de 20 marcas conectadas. Veja o que o agente de IA já faz e como preparar sua empresa para ser recomendada.",
+    "category": "Marketing e Vendas",
+    "tags": [
+      "Muse da Meta no Brasil",
+      "Muse no WhatsApp",
+      "agente de IA da Meta",
+      "comércio agêntico no Brasil",
+      "conectores do Muse",
+      "como vender no Muse da Meta",
+      "Muse Magalu Shopee VTEX",
+      "agente de IA que compra pelo WhatsApp",
+      "Muse para pequenas empresas"
+    ],
+    "image": "img/blog/muse-da-meta-no-brasil-hero.webp",
+    "og": "img/blog/og-muse-da-meta-no-brasil.jpg",
+    "wordcount": 2500,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "Meta (sala de imprensa Brasil), Muse, o agente pessoal de IA da Meta, chega ao Brasil, 03/12/2026: https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/",
+      "Meta (sala de imprensa Brasil), Muse chega ao Brasil conectado às marcas que fazem parte do dia a dia dos brasileiros, 03/12/2026: https://about.fb.com/br/news/2026/12/muse-chega-ao-brasil-conectado-as-marcas-que-fazem-parte-do-dia-a-dia-dos-brasileiros/",
+      "Exame (Tamires Vitorio), Muse, IA da Meta que faz compras pelo WhatsApp, chega ao Brasil, 03/12/2026: https://exame.com/inteligencia-artificial/agente-pessoal-de-ia-da-meta-muse-chega-ao-brasil/",
+      "Mundo do Marketing (Priscilla Oliveira), Comércio agêntico: Muse, da Meta, chega ao Brasil conectado a 25 empresas, 03/12/2026: https://mundodomarketing.com.br/comercio-agentico-muse-da-meta-chega-ao-brasil-conectado-a-25-empresas",
+      "ANTI/HYPE (Gustavo Bonato Abrão), Muse da Meta reserva carro na Movida, mas na Magalu só compara preço, 03/12/2026: https://antihype.com.br/c/ia/parceiros-muse-meta-compra-reserva-lojas/",
+      "AVNews / Ativo Virtual (Bruno Melo), MELI34: Muse chega ao WhatsApp sem Mercado Livre, 06/12/2026: https://www.ativovirtual.com.br/avnews/artigos/meli34-muse-chega-ao-whatsapp-sem-mercado-livre",
+      "Correio Braziliense / 1News (Romário Junior), Muse: nova inteligência artificial da Meta chega ao Brasil e executa tarefas, 06/12/2026: https://1news.correiobraziliense.com.br/noticia/915457/especiais/muse-nova-inteligencia-artificial-da-meta-chega-ao-brasil-e-executa-tarefas-06122026",
+      "TechCrunch (Aisha Malik), Meta is expanding its AI agent Muse to small businesses, 29/09/2026: https://techcrunch.com/2026/09/29/meta-is-expanding-its-ai-agent-muse-to-small-businesses/",
+      "RuntimeWire, Meta opens Muse connectors so developers can plug services into its agent: https://runtimewire.com/article/meta-opens-muse-connectors-developers",
+      "CryptoBriefing, Meta opens Muse to third-party developers with new connector API, 20/09/2026: https://cryptobriefing.com/meta-muse-developer-connector-api-access/"
+    ]
+  },
+  {
     "slug": "chatbot-com-atendimento-humano",
     "url": "blog/chatbot-com-atendimento-humano/",
     "date": "2026-12-06",

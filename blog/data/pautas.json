@@ -185,5 +185,16 @@
     "status": "publicada",
     "slug": "chatbot-com-atendimento-humano",
     "publicada_em": "2026-12-06"
+  },
+  {
+    "id": "2026-12-07-muse-meta-brasil",
+    "adicionada_em": "2026-12-07",
+    "noticia": "Meta lança no Brasil (03/12) o Muse, agente pessoal de IA em português pelo WhatsApp, apps e muse.ai, com mais de 20 conectores (Magalu, Shopee, VTEX, Movida, Decolar e outros); Amazon e Mercado Livre ficam de fora",
+    "link": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/",
+    "observacao": "Angulo: o que cada conector faz de verdade e como PMEs ficam legíveis para agentes e entram no comércio agêntico pelo WhatsApp",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "muse-da-meta-no-brasil",
+    "publicada_em": "2026-12-07"
   }
 ]
