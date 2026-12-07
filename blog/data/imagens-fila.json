@@ -4,8 +4,9 @@
     "prompt": "Cinematic wide shot at night of a human hand holding a smartphone with a glowing chat conversation, above the screen a translucent humanoid AI agent made of violet and cyan light rises and arranges floating holographic storefronts around it: shopping bags, a rental car, airplane boarding pass, cinema tickets and product boxes orbiting like a personal marketplace, a vibrant Brazilian city skyline with lit skyscrapers blurred in the background, volumetric fog, dramatic rim lighting in violet and cyan, shallow depth of field, sense of power and convenience, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "Muse da Meta no Brasil",
     "og_sub": "Como sua empresa entra no agente de IA do WhatsApp",
-    "status": "pendente",
-    "tentativas": 0
+    "status": "gerada",
+    "tentativas": 1,
+    "gerada_em": "2026-12-07T06:02:41-03:00"
   },
   {
     "slug": "chatbot-com-atendimento-humano",
