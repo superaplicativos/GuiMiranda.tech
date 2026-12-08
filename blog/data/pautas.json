@@ -196,5 +196,16 @@
     "status": "publicada",
     "slug": "muse-da-meta-no-brasil",
     "publicada_em": "2026-12-07"
+  },
+  {
+    "id": "2026-12-08-core-update-dezembro",
+    "adicionada_em": "2026-12-08",
+    "noticia": "Google pré-anuncia (24/11) o core update de dezembro de 2026, ainda sem data de início, com foco em perguntas longas e complexas e em resultados personalizados, valendo para todos os países e idiomas",
+    "link": "https://www.seroundtable.com/google-december-2026-core-update-preannounced-42615.html",
+    "observacao": "Angulo: o que muda para empresas que vendem pelo Google e roteiro de preparação antes, durante e depois da distribuição",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "core-update-dezembro-2026",
+    "publicada_em": "2026-12-08"
   }
 ]
