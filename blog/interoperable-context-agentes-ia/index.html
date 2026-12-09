@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interoperable Context: o pacto para agentes de IA | GuiMiranda.tech</title>
+<meta name="description" content="Interoperable Context: OpenAI, Microsoft, Nvidia e Notion prometem contexto portável entre agentes de IA. Veja o que muda e como não ficar preso a fornecedor.">
+<meta name="keywords" content="interoperable context, contexto interoperável agentes de ia, interoperable context openai microsoft nvidia notion, portabilidade de contexto entre agentes, mcp agents.md agent skills, como evitar lock-in de ia na empresa, padrões abertos para agentes de ia, agentes de ia para empresas 2026">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Guilherme Miranda">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Ribeirão Preto">
+<meta name="theme-color" content="#05070D">
+<link rel="canonical" href="https://superaplicativos.github.io/GuiMiranda.tech/blog/interoperable-context-agentes-ia/">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Guilherme Miranda | Mentoria em IA, Marketing e Tecnologia">
+<meta property="og:url" content="https://superaplicativos.github.io/GuiMiranda.tech/blog/interoperable-context-agentes-ia/">
+<meta property="og:title" content="Interoperable Context: o pacto de OpenAI, Microsoft, Nvidia e Notion para agentes de IA">
+<meta property="og:description" content="Interoperable Context: OpenAI, Microsoft, Nvidia e Notion prometem contexto portável entre agentes de IA. Veja o que muda e como não ficar preso a fornecedor.">
+<meta property="og:image" content="https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-interoperable-context-agentes-ia.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cena cinematográfica de vários agentes de IA em forma de figuras de luz violeta e ciano trocando cubos luminosos de conhecimento por pontes de luz entre torres de dados, simbolizando o Interoperable Context, o pacto para levar o contexto da empresa entre agentes de IA.">
+<meta property="article:published_time" content="2026-12-09T09:00:00-03:00">
+<meta property="article:modified_time" content="2026-12-09T09:00:00-03:00">
+<meta property="article:author" content="Guilherme Miranda">
+<meta property="article:section" content="Agentes e Automacao">
+<meta property="article:tag" content="interoperable context">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Interoperable Context: o pacto de OpenAI, Microsoft, Nvidia e Notion para agentes de IA">
+<meta name="twitter:description" content="Interoperable Context: OpenAI, Microsoft, Nvidia e Notion prometem contexto portável entre agentes de IA. Veja o que muda e como não ficar preso a fornecedor.">
+<meta name="twitter:image" content="https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-interoperable-context-agentes-ia.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/interoperable-context-agentes-ia/#artigo",
+      "headline": "Interoperable Context: o pacto que pode libertar seus agentes de IA",
+      "description": "Interoperable Context: OpenAI, Microsoft, Nvidia e Notion prometem contexto portável entre agentes de IA. Veja o que muda e como não ficar preso a fornecedor.",
+      "image": "https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-interoperable-context-agentes-ia.jpg",
+      "datePublished": "2026-12-09T09:00:00-03:00",
+      "dateModified": "2026-12-09T09:00:00-03:00",
+      "inLanguage": "pt-BR",
+      "wordCount": 2497,
+      "articleSection": "Agentes e Automacao",
+      "keywords": "interoperable context, contexto interoperável agentes de ia, interoperable context openai microsoft nvidia notion, portabilidade de contexto entre agentes, mcp agents.md agent skills, como evitar lock-in de ia na empresa, padrões abertos para agentes de ia, agentes de ia para empresas 2026",
+      "author": {
+        "@type": "Person",
+        "@id": "https://superaplicativos.github.io/GuiMiranda.tech/#person",
+        "name": "Guilherme Miranda",
+        "url": "https://superaplicativos.github.io/GuiMiranda.tech/sobre.html",
+        "jobTitle": "Mentor e consultor em tecnologia, IA e marketing digital"
+      },
+      "publisher": { "@id": "https://superaplicativos.github.io/GuiMiranda.tech/#person" },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/interoperable-context-agentes-ia/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/interoperable-context-agentes-ia/#faq",
+      "mainEntity": [{"@type": "Question", "name": "O que é o Interoperable Context?", "acceptedAnswer": {"@type": "Answer", "text": "É uma carta aberta e um grupo de trabalho lançados em 7 de dezembro de 2026 por Notion, OpenAI, Microsoft e Nvidia. As empresas se comprometem a apoiar padrões que permitam reutilizar instruções, skills, plugins, bases de conhecimento e documentos entre agentes de IA de fornecedores diferentes."}},{"@type": "Question", "name": "Quais padrões fazem parte do Interoperable Context?", "acceptedAnswer": {"@type": "Answer", "text": "A carta cita quatro padrões já existentes: MCP, para conectar agentes a ferramentas e dados, AGENTS.md, para instruções de projeto, Agent Skills, para empacotar procedimentos reutilizáveis, e Agent Plugins. Onde não houver padrão, as empresas dizem que vão criar juntas."}},{"@type": "Question", "name": "As memórias e o histórico de conversas vão poder ser levados de um agente para outro?", "acceptedAnswer": {"@type": "Answer", "text": "Não pela carta atual. Ela diz que históricos de conversa, memórias, personalização e outros estados internos não precisam ser interoperáveis e podem ficar privados em cada plataforma. Por isso vale guardar o que é importante em documentos da própria empresa."}},{"@type": "Question", "name": "A Anthropic e o Google assinaram o Interoperable Context?", "acceptedAnswer": {"@type": "Answer", "text": "Não estão entre as quatro signatárias da carta de 7 de dezembro de 2026, e não houve explicação pública sobre a ausência. O grupo se declara aberto a qualquer empresa que construa com IA."}},{"@type": "Question", "name": "O que minha empresa deve fazer agora?", "acceptedAnswer": {"@type": "Answer", "text": "Organizar o próprio contexto em formatos abertos: instruções e processos em Markdown, skills para tarefas repetitivas, sistemas com conector MCP e uma política clara de memória. Também vale exigir em contrato a exportação de instruções, skills e documentos."}}]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://superaplicativos.github.io/GuiMiranda.tech/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://superaplicativos.github.io/GuiMiranda.tech/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Interoperable Context: o pacto que pode libertar seus agentes de IA", "item": "https://superaplicativos.github.io/GuiMiranda.tech/blog/interoperable-context-agentes-ia/" }
+      ]
+    }
+  ]
+}
+</script>
+<script src="../../js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="header">
+  <div class="container header__in">
+    <a class="brand" href="../../index.html" aria-label="GuiMiranda.tech, página inicial">
+      <span class="brand__mark" aria-hidden="true">GM</span>
+      <span class="brand__name">GuiMiranda<small>.tech</small></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="../../index.html#para-quem">Para quem</a>
+      <a href="../../sobre.html">Sobre</a>
+      <a href="../../mentoria.html">Trilhas</a>
+      <a href="../../empresas.html">Empresas</a>
+      <a href="../../planos.html">Planos</a>
+      <a href="../">Blog</a>
+      <a href="../../faq.html">FAQ</a>
+      <a href="../../contato.html">Contato</a>
+    </nav>
+    <div class="header__cta">
+      <a class="btn btn-ghost btn--sm" href="tel:+5511966161611">(11) 96616-1611</a>
+      <a class="btn btn-whats btn--sm" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+Interoperable+Context+e+a+portabilidade+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        Comprar agora
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menu" aria-controls="nav-main">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ HERO DO ARTIGO ============ -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Trilha de navegação">
+      <a href="../../index.html">Início</a>
+      <span aria-hidden="true">/</span>
+      <a href="../">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Interoperable Context</span>
+    </nav>
+    <p class="eyebrow">Agentes e Automacao</p>
+    <h1>Interoperable Context: <span class="grad-text">o pacto</span> que pode libertar seus agentes de IA</h1>
+    <p class="lead">Interoperable Context é um compromisso público assinado em 7 de dezembro de 2026 por OpenAI, Microsoft, Nvidia e Notion para que o contexto que você constrói para um agente de IA, como instruções, skills, plugins, bases de conhecimento e documentos, funcione em outros agentes sem precisar ser refeito. Ainda não há especificação nem prazo, mas a direção ficou clara: quem organizar hoje o próprio contexto em padrões abertos como MCP, AGENTS.md e Agent Skills vai trocar de ferramenta sem recomeçar do zero.</p>
+    <div class="article-meta">
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><time datetime="2026-12-09">9 de dezembro de 2026</time></span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Leitura de ~12 min</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.77 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>Agentes de IA e padrões abertos</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMAGEM DE CAPA ============ -->
+<section class="section--tight">
+  <div class="container">
+    <figure class="article-hero">
+      <div class="photo-frame">
+        <picture>
+          <source srcset="../../img/blog/interoperable-context-agentes-ia-hero.webp" type="image/webp">
+          <img src="../../img/blog/interoperable-context-agentes-ia-hero.jpg" width="1344" height="672" alt="Cena cinematográfica de vários agentes de IA em forma de figuras de luz violeta e ciano trocando cubos luminosos de conhecimento por pontes de luz entre torres de dados, simbolizando o Interoperable Context, o pacto para levar o contexto da empresa entre agentes de IA." fetchpriority="high">
+        </picture>
+      </div>
+      <figcaption>O contexto da sua empresa deveria viajar com você entre agentes de IA. É isso que o Interoperable Context promete. Imagem gerada por IA.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <nav class="toc" aria-label="Sumário do artigo">
+      <b>Neste artigo você vai ver</b>
+      <ol>
+        <li><a href="#o-que-e">O que é o Interoperable Context?</a></li>
+        <li><a href="#quem-assinou">Quem assinou e o que cada empresa disse?</a></li>
+        <li><a href="#padroes">Quais padrões o pacto promete apoiar?</a></li>
+        <li><a href="#o-que-fica-de-fora">O que entra e o que fica de fora da portabilidade?</a></li>
+        <li><a href="#o-que-muda">O que muda para empresários e executivos?</a></li>
+        <li><a href="#como-se-preparar">Como preparar sua empresa em 6 passos?</a></li>
+        <li><a href="#riscos">Quais são os limites e os riscos do pacto?</a></li>
+        <li><a href="#visao">Qual é a minha leitura como mentor?</a></li>
+        <li><a href="#resumo">Resumo em uma frase</a></li>
+        <li><a href="#faq">Perguntas frequentes</a></li>
+      </ol>
+    </nav>
+    <div class="prose mt-4">
+      <p>Eu repito uma frase nas mentorias há meses: o ativo não é o agente, é o contexto que você entrega para ele. O modelo da vez muda a cada trimestre, mas o manual de atendimento, o tom de voz da marca, os processos do time e a base de documentos são seus e levam anos para ficar bons. Nesta semana, quatro das maiores empresas do setor assinaram uma carta que, na prática, concorda com isso. Neste artigo eu separo o que a carta diz do que ainda é promessa, com fontes, e mostro o que eu faria agora na sua empresa para não ficar refém de nenhum fornecedor.</p>
+<h2 id="o-que-e">O que é o Interoperable Context?</h2>
+<p>O Interoperable Context é ao mesmo tempo uma carta aberta e um grupo de trabalho. A carta foi publicada em 7 de dezembro de 2026 no site <a href="https://interoperable-context.org/letter" rel="noopener" target="_blank">interoperable-context.org</a> e tem quatro empresas por trás: Notion, OpenAI, Microsoft e Nvidia. O compromisso central, citado pela <a href="https://www.thinkfacility.com/blog/notion-nvidia-openai-microsoft-interoperable-context-letter/" rel="noopener" target="_blank">Think Facility</a>, é este: "nós, as empresas que constroem agentes e sistemas de contexto, nos comprometemos a ampliar o suporte a padrões que permitem contexto interoperável". A tradução é minha.</p>
+<p>O <a href="https://www.implicator.ai/nvidia-openai-microsoft-notion-form-new-consortium-expand/" rel="noopener" target="_blank">Implicator</a> reproduz a frase que mostra o método: "Onde já existem padrões, vamos adotá-los e ampliá-los. Onde não existem, vamos desenvolvê-los juntos à medida que a IA evolui." Ou seja, a ideia não é inventar um protocolo do zero, e sim apoiar o que já está em uso no mercado e preencher as lacunas.</p>
+<p>Três definições curtas que eu uso para alinhar qualquer time antes de discutir o tema:</p>
+<ul>
+<li><b>Contexto</b>, para um agente de IA, é tudo o que ele precisa saber para trabalhar bem no seu negócio: instruções, procedimentos, preferências, fontes confiáveis, documentos e ferramentas que pode usar. A carta, segundo o <a href="https://blog.pebblous.ai/blog/interoperable-context-letter-agent-memory/en/" rel="noopener" target="_blank">Pebblous</a>, fala em hábitos, preferências, fontes confiáveis, tom de e-mail e procedimentos de trabalho da equipe.</li>
+<li><b>Contexto interoperável</b> é o contexto que, uma vez criado num agente ou plataforma, pode ser lido e reutilizado por outro agente, de outro fornecedor, sem ser reescrito.</li>
+<li><b>Lock-in</b> (aprisionamento tecnológico) é quando sair de um fornecedor custa tão caro, em tempo ou dinheiro, que você fica nele mesmo quando já existe opção melhor.</li>
+</ul>
+
+<h2 id="quem-assinou">Quem assinou e o que cada empresa disse?</h2>
+<p>As quatro signatárias são Notion, OpenAI, Microsoft e Nvidia. O <a href="https://tbreak.com/openai-microsoft-nvidia-notion-ai-agents-interoperable-context/" rel="noopener" target="_blank">tbreak</a> e a Think Facility atribuem a iniciativa à Notion. O fundador da Notion, Ivan Zhao, anunciou o grupo no X com uma frase que resume a tese, reproduzida pela Think Facility: "O contexto dos clientes pertence aos clientes, e ele deveria funcionar em todos os modelos e em todos os agentes." No mesmo post, ele disse que o grupo está "aberto a todos que constroem em IA".</p>
+<p>Pela Microsoft, Charles Lamanna, vice-presidente executivo responsável por Copilot, agentes e plataforma, declarou, segundo o Implicator: "Os clientes devem ser donos e ter controle dos dados que alimentam seus agentes e poder usá-los nas ferramentas de IA que escolherem." Pela Nvidia, Kari Briski, vice-presidente de software de IA generativa para empresas, disse ao tbreak que o esforço "vai ter que ser algo compartilhado, aberto e de alcance mundial".</p>
+<p>Um dado me chamou mais atenção do que as frases institucionais. De acordo com o Implicator, Zhao afirmou que, no mês anterior, os agentes de IA da Notion produziram mais dados do que os usuários humanos da plataforma. Se isso vale para outras empresas, a pergunta "onde esse contexto fica e quem controla" deixa de ser técnica e vira estratégica.</p>
+
+<h2 id="padroes">Quais padrões o pacto promete apoiar?</h2>
+<p>A carta cita quatro padrões que já existem. Nenhum é novo, e por isso o movimento importa: ele sinaliza quais formatos têm mais chance de virar o "PDF" do mundo dos agentes.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Padrão</th><th>Para que serve</th><th>Origem</th><th>O que eu faria com ele na empresa</th></tr>
+</thead>
+<tbody>
+<tr><td>MCP (Model Context Protocol)</td><td>Conecta agentes a ferramentas e fontes de dados externas (Implicator)</td><td>Lançado pela Anthropic no fim de 2024 (Pebblous)</td><td>Priorizar sistemas (CRM, ERP, agenda) que ofereçam servidor MCP</td></tr>
+<tr><td>AGENTS.md</td><td>Arquivo Markdown com instruções do projeto para agentes de programação (Pebblous)</td><td>OpenAI (Think Facility)</td><td>Manter um AGENTS.md em todo repositório de código da empresa</td></tr>
+<tr><td>Agent Skills</td><td>Formato aberto para empacotar conhecimento de procedimento em instruções, scripts e materiais de referência reutilizáveis (Implicator)</td><td>Anthropic (Implicator)</td><td>Transformar processos repetitivos em skills documentadas</td></tr>
+<tr><td>Agent Plugins</td><td>Formato compartilhado de plugins em que várias empresas se alinharam (Pebblous)</td><td>Acordo entre empresas do setor (tbreak cita um acordo de agosto)</td><td>Preferir integrações empacotadas nesse formato quando houver opção</td></tr>
+</tbody>
+</table>
+</div>
+<p>Um detalhe de governança que muita gente não sabe: segundo o Pebblous e a Think Facility, o MCP e o AGENTS.md foram doados à Agentic AI Foundation, criada em dezembro de 2025 sob a Linux Foundation. O Implicator afirma que três dos quatro padrões citados já estão nessa fundação, mas não diz quais, e as outras fontes só confirmam dois. Também é curioso que a Anthropic, criadora do MCP e do formato Agent Skills, não esteja entre as signatárias. O Pebblous registra que nenhum veículo publicou declaração da Anthropic nem do Google sobre a ausência, e que o motivo não é conhecido.</p>
+
+<h2 id="o-que-fica-de-fora">O que entra e o que fica de fora da portabilidade?</h2>
+<p>Esse é o ponto mais importante para quem decide compras, e quase nenhuma manchete deu destaque. A carta lista exemplos do que deveria circular entre agentes: bases de conhecimento compartilhadas, plugins, skills e instruções criados num lugar e reutilizados em qualquer agente, e documentos ou entregas que um agente cria e outro continua. A Think Facility cita o trecho que fala em usar outro agente "sem recriar instruções, skills, documentos e artefatos".</p>
+<p>Agora o que fica de fora. Segundo a carta, reproduzida pelo Pebblous e pela Think Facility, "históricos de conversa, memórias, personalização e outros estados internos" não precisam ser interoperáveis e podem ficar privados dentro do agente ou da plataforma. O Implicator acrescenta que informações proprietárias sobre modelos e sistemas dos fornecedores também ficam protegidas.</p>
+<ul>
+<li><b>Entra:</b> instruções, skills, plugins, bases de conhecimento, documentos e artefatos.</li>
+<li><b>Fica de fora:</b> histórico de conversas, memórias, personalização e estado interno do agente.</li>
+</ul>
+<p>Existe uma tensão aqui que vale registrar. O tbreak reproduz um trecho do post de Zhao dizendo que o grupo se importa com o que o agente lê e escreve, "especificamente coisas como skills, memórias, plugins". O Pebblous relata que ele disse à Bloomberg que o grupo também tem interesse em memórias. Mas a carta, como está, exclui as memórias. Minha leitura prática: não conte com portabilidade de memória tão cedo. Se a memória do agente tem valor para o seu negócio, ela precisa existir também fora dele, num lugar que você controla.</p>
+
+<h2 id="o-que-muda">O que muda para empresários e executivos?</h2>
+<p>No curto prazo, nada muda na tela. O tbreak é explícito: nenhum produto, data ou mudança no ChatGPT ou no Copilot foi anunciado. O Pebblous resume que a carta não traz cronograma, especificação técnica nem órgão de governança, e a Think Facility observa que ela não fixa prazo, não nomeia uma primeira entrega e não descreve como verificar se cada empresa cumpriu a palavra. É um compromisso voluntário.</p>
+<p>Mesmo assim, o sinal orienta decisões que você vai tomar nos próximos meses. Quando quatro empresas desse tamanho dizem publicamente que o contexto pertence ao cliente, fica mais difícil para qualquer fornecedor justificar um formato fechado. E você ganha um argumento de negociação.</p>
+<h3>Três consequências práticas</h3>
+<ol>
+<li><b>A briga dos fornecedores muda de lugar.</b> Se o contexto ficar portável, ninguém prende o cliente pelo manual que ele escreveu. A disputa passa para qualidade do modelo, preço e experiência.</li>
+<li><b>Seu contexto vira patrimônio.</b> Processos bem descritos, skills e bases organizadas passam a valer em qualquer ferramenta.</li>
+<li><b>A memória continua sendo terreno de cada plataforma.</b> O que o agente aprende conversando com você pode não sair com você. Isso pede uma política simples: o que é importante vira documento seu, não fica só na memória do fornecedor.</li>
+</ol>
+<p>Se você acompanhou o que eu escrevi sobre o <a href="../chatgpt-dots-agentes-de-ia/">ChatGPT Dots</a> e sobre o <a href="../muse-da-meta-no-brasil/">Muse da Meta no Brasil</a>, já percebeu o padrão: cada grande empresa quer ser o lugar onde o seu agente mora. O Interoperable Context é a primeira vez que parte delas se compromete publicamente a deixar a mudança mais barata.</p>
+
+<div class="cta-post">
+        <p><b>Quer organizar o contexto da sua empresa para usar qualquer agente de IA sem recomeçar do zero?</b> Na trilha de <a href="../../trilha-ia.html">IA aplicada ao negócio</a> da mentoria, eu mapeio com você os processos, monto as primeiras skills e instruções em formato aberto e escolho as ferramentas certas, presencial em Ribeirão Preto e São Paulo ou online.</p>
+        <a class="btn btn-whats" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+Interoperable+Context+e+a+portabilidade+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">Quero organizar meus agentes</a>
+      </div>
+
+<h2 id="como-se-preparar">Como preparar sua empresa para o contexto interoperável em 6 passos?</h2>
+<p>Não espere a especificação ficar pronta. Tudo abaixo funciona hoje e fica ainda mais valioso se o pacto andar. É o roteiro que eu uso com clientes que já usam IA, mas de forma espalhada.</p>
+<ol>
+<li><b>Faça o inventário de contexto.</b> Liste onde estão hoje as instruções que você passa para a IA: prompts salvos, GPTs personalizados, projetos, agentes, planilhas de apoio. Muitas vezes, metade disso está na conta pessoal de alguém.</li>
+<li><b>Tire o contexto de dentro das ferramentas.</b> Escreva instruções, tom de voz, regras de atendimento e procedimentos em arquivos Markdown, numa pasta da empresa com controle de versão. Markdown é texto puro, lido por qualquer agente, e é o formato do AGENTS.md e das skills.</li>
+<li><b>Transforme processos repetitivos em skills.</b> Uma skill é um pacote com a instrução do processo, exemplos e, se preciso, scripts e materiais de referência. Comece por três processos que se repetem toda semana, como proposta comercial, resposta a cliente e relatório mensal.</li>
+<li><b>Escolha sistemas que conversam por MCP.</b> Na próxima compra ou renovação de CRM, ERP, agenda ou help desk, pergunte se existe conector MCP oficial. Sistema que não conecta com agentes vai virar ilha.</li>
+<li><b>Crie uma política de memória.</b> Decida o que pode ficar só na memória do agente e o que precisa virar documento da empresa. Decisões, preferências de clientes e aprendizados de processo devem ir para a sua base, não só para a memória da plataforma.</li>
+<li><b>Coloque a portabilidade no contrato.</b> Ao contratar plataforma de agentes, peça por escrito que instruções, skills e documentos possam ser exportados em formato aberto. Use a própria carta como referência na negociação.</li>
+</ol>
+<p>Nenhum passo exige programar: é organização. Se você quer entender a base do tema antes, eu explico os fundamentos no artigo sobre <a href="../agentes-autonomos-de-ia/">agentes autônomos de IA</a>.</p>
+
+<h3>Perguntas que eu faria ao fornecedor antes de assinar</h3>
+<ul>
+<li>Consigo exportar instruções, skills e base de conhecimento em formato aberto, como Markdown?</li>
+<li>A plataforma suporta MCP para conectar meus sistemas, e quais conectores são oficiais?</li>
+<li>O que acontece com memórias e históricos se eu cancelar o contrato?</li>
+<li>A empresa pretende aderir ao Interoperable Context ou apoiar os padrões citados na carta?</li>
+</ul>
+
+<h2 id="riscos">Quais são os limites e os riscos do pacto?</h2>
+<p>Sou otimista com a direção, mas uma carta sem prazo, sem especificação e sem verificação pode virar só marketing. Três pontos merecem atenção.</p>
+<ul>
+<li><b>Ausências importantes.</b> A Anthropic, que criou o MCP e o Agent Skills, e o Google não assinaram. Um pacto de interoperabilidade é tão forte quanto o número de grandes plataformas dentro dele. O e-mail para adesão divulgado pelos veículos é join@interoperable-context.org.</li>
+<li><b>Sem governança definida.</b> O Implicator observa que a carta não explica como o grupo vai se organizar nem se vai trabalhar com a Agentic AI Foundation, que já abriga parte desses padrões.</li>
+<li><b>Memória fora da conta.</b> Como vimos, a parte mais pessoal do contexto pode continuar presa. E é ela que mais cresce à medida que os agentes trabalham mais.</li>
+</ul>
+<p>Mesmo assim, organizar o contexto em formato aberto custa pouco e protege você em qualquer cenário: se o pacto avançar, você está pronto; se não, continua dono do seu manual.</p>
+
+<h2 id="visao">Qual é a minha leitura como mentor?</h2>
+<p>Eu, Guilherme Miranda, em 27 anos fundando startups e entregando mais de 1.200 sites e apps, eu vi esse filme algumas vezes: cada fornecedor cria o próprio formato, o mercado cansa de pagar para migrar e surgem os padrões. Com agentes de IA, esse ciclo está acontecendo em meses.</p>
+<p>A minha recomendação para empresários e executivos é tratar o contexto como tratam a contabilidade: um ativo da empresa, organizado, versionado e independente de quem opera. Quem deixar o contexto espalhado em contas pessoais e memórias de plataforma vai descobrir o lock-in no pior momento, quando precisar trocar. Se a sua empresa já está nesse ponto, a <a href="../../empresas.html">mentoria para empresas</a> foi desenhada para isso, e as <a href="../../mentoria.html">trilhas</a> e os <a href="../../planos.html">planos</a> mostram os formatos.</p>
+
+<h2 id="resumo">Resumo em uma frase</h2>
+<p>O Interoperable Context, assinado em 7 de dezembro de 2026 por OpenAI, Microsoft, Nvidia e Notion, promete tornar instruções, skills, plugins, bases de conhecimento e documentos portáveis entre agentes de IA por meio de padrões como MCP, AGENTS.md, Agent Skills e Agent Plugins, ainda sem prazo nem especificação e deixando memórias de fora, então o movimento inteligente é organizar hoje o contexto da sua empresa em formatos abertos.</p>
+
+<p><b>Fontes:</b> <a href="https://interoperable-context.org/letter" rel="noopener" target="_blank">carta Interoperable Context</a>; <a href="https://www.implicator.ai/nvidia-openai-microsoft-notion-form-new-consortium-expand/" rel="noopener" target="_blank">Implicator</a>; <a href="https://tbreak.com/openai-microsoft-nvidia-notion-ai-agents-interoperable-context/" rel="noopener" target="_blank">tbreak</a>; <a href="https://blog.pebblous.ai/blog/interoperable-context-letter-agent-memory/en/" rel="noopener" target="_blank">Pebblous</a>; <a href="https://www.thinkfacility.com/blog/notion-nvidia-openai-microsoft-interoperable-context-letter/" rel="noopener" target="_blank">Think Facility</a>. Traduções das citações feitas por mim.</p>
+
+      <h2 id="faq">Perguntas frequentes (FAQ)</h2>
+      <div class="faq">
+        <details>
+          <summary>O que é o Interoperable Context?</summary>
+          <div class="a"><p>É uma carta aberta e um grupo de trabalho lançados em 7 de dezembro de 2026 por Notion, OpenAI, Microsoft e Nvidia. As empresas se comprometem a apoiar padrões que permitam reutilizar instruções, skills, plugins, bases de conhecimento e documentos entre agentes de IA de fornecedores diferentes.</p></div>
+        </details>
+        <details>
+          <summary>Quais padrões fazem parte do Interoperable Context?</summary>
+          <div class="a"><p>A carta cita quatro padrões já existentes: MCP, para conectar agentes a ferramentas e dados, AGENTS.md, para instruções de projeto, Agent Skills, para empacotar procedimentos reutilizáveis, e Agent Plugins. Onde não houver padrão, as empresas dizem que vão criar juntas.</p></div>
+        </details>
+        <details>
+          <summary>As memórias e o histórico de conversas vão poder ser levados de um agente para outro?</summary>
+          <div class="a"><p>Não pela carta atual. Ela diz que históricos de conversa, memórias, personalização e outros estados internos não precisam ser interoperáveis e podem ficar privados em cada plataforma. Por isso vale guardar o que é importante em documentos da própria empresa.</p></div>
+        </details>
+        <details>
+          <summary>A Anthropic e o Google assinaram o Interoperable Context?</summary>
+          <div class="a"><p>Não estão entre as quatro signatárias da carta de 7 de dezembro de 2026, e não houve explicação pública sobre a ausência. O grupo se declara aberto a qualquer empresa que construa com IA.</p></div>
+        </details>
+        <details>
+          <summary>O que minha empresa deve fazer agora?</summary>
+          <div class="a"><p>Organizar o próprio contexto em formatos abertos: instruções e processos em Markdown, skills para tarefas repetitivas, sistemas com conector MCP e uma política clara de memória. Também vale exigir em contrato a exportação de instruções, skills e documentos.</p></div>
+        </details>
+      </div>
+
+      <aside class="author-box">
+        <img src="../../img/gui-hero.webp" alt="Guilherme Miranda, mentor de IA, marketing e tecnologia" width="88" height="88">
+        <div>
+          <h3>Escrito por Guilherme Miranda</h3>
+          <p>Mentor e consultor em tecnologia, IA e marketing digital. 27 anos fundando startups, mais de 1.200 sites e apps entregues e mais de 80 livros publicados na Amazon. Presencial em Ribeirão Preto e São Paulo, online em todo o Brasil.</p>
+          <div class="author-links">
+            <a href="../../sobre.html">Sobre o mentor</a>
+            <a href="https://www.linkedin.com/in/desenvolvimentodeaplicativos/" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+Interoperable+Context+e+a+portabilidade+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">WhatsApp</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL (obrigatorio em TODO artigo) ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Seu contexto é patrimônio. Vamos organizá-lo juntos?</h2>
+      <p class="lead">Nas Mentorias Executivas (Essencial R$ 3.000 ou Advanced R$ 5.000, ou soluções sob medida), eu ajudo você a estruturar instruções, skills e integrações dos seus agentes de IA em padrões abertos, para usar o melhor modelo de cada momento sem ficar preso a fornecedor. Presencial em Ribeirão Preto e São Paulo ou online.</p>
+      <div class="cta-banner__btns">
+        <a class="btn btn-whats btn--lg" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+Interoperable+Context+e+a+portabilidade+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Falar com o Guilherme no WhatsApp
+        </a>
+        <a class="btn btn-ghost btn--lg" href="../../planos.html">Ver planos e preços</a>
+      </div>
+    </div>
+    <p class="center mt-3"><a class="post-more" href="../">Ver todos os artigos do blog <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../../index.html" aria-label="GuiMiranda.tech, página inicial">
+          <span class="brand__mark" aria-hidden="true">GM</span>
+          <span class="brand__name">GuiMiranda<small>.tech</small></span>
+        </a>
+        <p>Mentoria em IA, marketing digital, vendas, tecnologia e direito digital para empreendedores, empresários e profissionais liberais. Presencial em Ribeirão Preto e São Paulo e online em todo o Brasil.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="../../index.html">Início</a></li>
+          <li><a href="../../sobre.html">Sobre o mentor</a></li>
+          <li><a href="../../mentoria.html">Trilhas da mentoria</a></li>
+          <li><a href="../../empresas.html">Para empresas</a></li>
+          <li><a href="../../planos.html">Planos e preços</a></li>
+          <li><a href="../">Blog</a></li>
+          <li><a href="../../faq.html">Perguntas frequentes</a></li>
+          <li><a href="../../contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trilhas</h4>
+        <ul>
+          <li><a href="../../trilha-ia.html">IA aplicada ao negócio</a></li>
+          <li><a href="../../trilha-marketing.html">Marketing e Vendas</a></li>
+          <li><a href="../../trilha-presenca.html">Presença Digital</a></li>
+          <li><a href="../../trilha-tecnologia.html">Tecnologia e Produtividade</a></li>
+          <li><a href="../../trilha-gestao.html">Gestão e Agilidade</a></li>
+          <li><a href="../../trilha-startups.html">Startups</a></li>
+          <li><a href="../../trilha-juridico.html">Jurídico e Direito Digital</a></li>
+          <li><a href="../../trilha-livros.html">Autoria e Livros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <div class="footer__nap">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Ribeirão Preto e São Paulo, SP, Brasil<br>Atendimento online em todo o país</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>WhatsApp: <a href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+Interoperable+Context+e+a+portabilidade+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">(11) 96616-1611</a></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><a href="https://www.linkedin.com/in/desenvolvimentodeaplicativos/" rel="noopener" target="_blank">Guilherme Miranda no LinkedIn</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span class="ano">2026</span> Guilherme Miranda · Consultoria e Desenvolvimento em Tecnologia e Marketing Digital.</p>
+      <p>GuiMiranda.tech · <a href="../../index.html">Mentoria IA Ribeirão Preto</a> · <a href="../">Blog</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+Interoperable+Context+e+a+portabilidade+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank" aria-label="Falar com Guilherme Miranda no WhatsApp">
+  <span class="sr-wa">Comprar mentoria pelo WhatsApp</span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+</body>
+</html>

@@ -1,5 +1,36 @@
 [
   {
+    "slug": "interoperable-context-agentes-ia",
+    "url": "blog/interoperable-context-agentes-ia/",
+    "date": "2026-12-09",
+    "updated": "2026-12-09",
+    "title": "Interoperable Context: o pacto para agentes de IA",
+    "description": "Interoperable Context: OpenAI, Microsoft, Nvidia e Notion prometem contexto portável entre agentes de IA. Veja o que muda e como não ficar preso a fornecedor.",
+    "category": "Agentes e Automacao",
+    "tags": [
+      "interoperable context",
+      "contexto interoperável agentes de ia",
+      "interoperable context openai microsoft nvidia notion",
+      "portabilidade de contexto entre agentes",
+      "mcp agents.md agent skills",
+      "como evitar lock-in de ia na empresa",
+      "padrões abertos para agentes de ia",
+      "agentes de ia para empresas 2026"
+    ],
+    "image": "img/blog/interoperable-context-agentes-ia-hero.webp",
+    "og": "img/blog/og-interoperable-context-agentes-ia.jpg",
+    "wordcount": 2497,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "Interoperable Context, carta aberta de Notion, OpenAI, Microsoft e Nvidia, 07/12/2026: https://interoperable-context.org/letter",
+      "Implicator, Nvidia, OpenAI, Microsoft and Notion Start Agent Context Group, 08/12/2026: https://www.implicator.ai/nvidia-openai-microsoft-notion-form-new-consortium-expand/",
+      "tbreak, OpenAI and Microsoft form group to connect AI agents, 08/12/2026: https://tbreak.com/openai-microsoft-nvidia-notion-ai-agents-interoperable-context/",
+      "Pebblous, Interoperable Context Letter Leaves AI Agent Memory Behind, 08/12/2026: https://blog.pebblous.ai/blog/interoperable-context-letter-agent-memory/en/",
+      "Think Facility, Notion, OpenAI, Microsoft and Nvidia pledge to back standards for moving context between AI agents, 12/2026: https://www.thinkfacility.com/blog/notion-nvidia-openai-microsoft-interoperable-context-letter/"
+    ]
+  },
+  {
     "slug": "core-update-dezembro-2026",
     "url": "blog/core-update-dezembro-2026/",
     "date": "2026-12-08",

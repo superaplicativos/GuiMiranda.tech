@@ -207,5 +207,16 @@
     "status": "publicada",
     "slug": "core-update-dezembro-2026",
     "publicada_em": "2026-12-08"
+  },
+  {
+    "id": "2026-12-09-interoperable-context",
+    "adicionada_em": "2026-12-09",
+    "noticia": "OpenAI, Microsoft, Nvidia e Notion publicam (07/12) a carta Interoperable Context e formam grupo de trabalho para tornar instruções, skills, plugins, bases de conhecimento e documentos portáveis entre agentes de IA via MCP, AGENTS.md, Agent Skills e Agent Plugins; memórias e históricos ficam de fora",
+    "link": "https://interoperable-context.org/letter",
+    "observacao": "Angulo: o contexto como patrimônio da empresa e como evitar lock-in de fornecedores de agentes de IA",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "interoperable-context-agentes-ia",
+    "publicada_em": "2026-12-09"
   }
 ]
