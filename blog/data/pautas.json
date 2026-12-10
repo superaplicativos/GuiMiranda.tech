@@ -218,5 +218,16 @@
     "status": "publicada",
     "slug": "interoperable-context-agentes-ia",
     "publicada_em": "2026-12-09"
+  },
+  {
+    "id": "2026-12-10-nano-banana-3",
+    "adicionada_em": "2026-12-10",
+    "noticia": "Google lança (08/12) o Nano Banana 3, modelo de imagens com camadas, isolamento de objetos, fundo transparente, SVG com texto editável, cor por código hexadecimal e upscale até 8K, no Gemini, Busca, Workspace, Flow, API e Google Ads",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "observacao": "Angulo: o que muda para marketing, e-commerce e marcas, quanto custa na API e processo de 5 passos para produzir criativos com IA",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "nano-banana-3-para-empresas",
+    "publicada_em": "2026-12-10"
   }
 ]
