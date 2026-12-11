@@ -1,5 +1,36 @@
 [
   {
+    "slug": "canva-cora-agente-de-ia",
+    "url": "blog/canva-cora-agente-de-ia/",
+    "date": "2026-12-11",
+    "updated": "2026-12-11",
+    "title": "Canva Cora: o agente de IA que cria e edita seus designs",
+    "description": "Canva Cora é o agente de IA do Canva que cria apresentações, sites e posts editáveis por conversa. Veja o que faz, quem pode usar e como aplicar no negócio.",
+    "category": "Marketing e Vendas",
+    "tags": [
+      "canva cora",
+      "canva cora o que é",
+      "agente de ia do canva",
+      "canva cora como usar",
+      "canva cora plano gratuito",
+      "canva ia para apresentações",
+      "agente de ia para design",
+      "ia para marketing pme"
+    ],
+    "image": "img/blog/canva-cora-agente-de-ia-hero.webp",
+    "og": "img/blog/og-canva-cora-agente-de-ia.jpg",
+    "wordcount": 2497,
+    "readingtime": 12,
+    "trend": "hot",
+    "fontes": [
+      "TechCrunch, Canva launches Cora, a new AI assistant, after layoffs and slowing growth, 08/12/2026: https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "9to5Mac, Canva introduces Cora, its next-generation AI design agent, 08/12/2026: https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+      "The Next Web, Canva launches Cora, a single AI agent, after pausing its last AI rollout: https://thenextweb.com/news/canva-cora-ai-agent-jumped-the-gun",
+      "Diginomica, Canva launches Cora, a conversational AI that orchestrates end-to-end visual design projects: https://diginomica.com/canva-launches-cora-conversational-ai-orchestrates-end-end-visual-design-projects",
+      "Fello AI, Canva Cora: What It Is, Which Plans Get It, How to Use It: https://felloai.com/canva-cora/"
+    ]
+  },
+  {
     "slug": "nano-banana-3-para-empresas",
     "url": "blog/nano-banana-3-para-empresas/",
     "date": "2026-12-10",

@@ -229,5 +229,16 @@
     "status": "publicada",
     "slug": "nano-banana-3-para-empresas",
     "publicada_em": "2026-12-10"
+  },
+  {
+    "id": "2026-12-11-canva-cora",
+    "adicionada_em": "2026-12-11",
+    "noticia": "Canva lança (08/12) o Cora, agente de IA único que cria e edita apresentações, sites, posts, e-mails e planilhas editáveis por conversa, com seletor Standard, Premium e Ultra, conectores como Slack, Salesforce, Gmail e Notion, trabalho em segundo plano na nuvem e custo mais de 90% menor que o Canva AI de abril; liberação gradual inclusive no plano gratuito",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "observacao": "Angulo: o que o Cora faz de verdade, quem pode usar, qual nível escolher e roteiro de 5 passos para PMEs produzirem material de vendas e marketing com o agente",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "canva-cora-agente-de-ia",
+    "publicada_em": "2026-12-11"
   }
 ]
