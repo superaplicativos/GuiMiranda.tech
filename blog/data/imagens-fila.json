@@ -4,9 +4,9 @@
     "prompt": "Cinematic wide shot of a quiet executive office at dawn seen through floor to ceiling glass over a city skyline, the chair empty, while an elegant luminous AI presence made of violet and cyan light streams works by itself, holographic email envelopes, calendar blocks and task cards floating and sorting themselves into neat glowing stacks in mid air, a smartphone on the desk lighting up with a soft morning briefing glow, a distant cloud data center visible as a constellation of lights on the horizon, volumetric fog, dramatic rim lighting, sense of anticipation, calm control and autonomy, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "Claude Duet",
     "og_sub": "O agente de IA proativo que trabalha por você",
-    "status": "pendente",
-    "tentativas": 1,
-    "erro": "Pollinations indisponivel: HTTP Error 401: Unauthorized"
+    "status": "gerada",
+    "tentativas": 2,
+    "gerada_em": "2026-12-12T15:30:36-03:00"
   },
   {
     "slug": "canva-cora-agente-de-ia",
