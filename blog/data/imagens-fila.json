@@ -5,7 +5,8 @@
     "og_titulo": "Claude Duet",
     "og_sub": "O agente de IA proativo que trabalha por você",
     "status": "pendente",
-    "tentativas": 0
+    "tentativas": 1,
+    "erro": "Pollinations indisponivel: HTTP Error 401: Unauthorized"
   },
   {
     "slug": "canva-cora-agente-de-ia",
