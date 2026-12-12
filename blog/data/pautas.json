@@ -240,5 +240,16 @@
     "status": "publicada",
     "slug": "canva-cora-agente-de-ia",
     "publicada_em": "2026-12-11"
+  },
+  {
+    "id": "2026-12-12-claude-duet",
+    "adicionada_em": "2026-12-12",
+    "noticia": "Anthropic tira o Claude Duet da prévia de pesquisa (10/12): agente proativo sem lista de espera para Pro, Max, Ultra e Team em mais de 150 países, exceto EEA, Reino Unido e Suíça; Team ativa em 17/12",
+    "link": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    "observacao": "Angulo: o que é, quem pode usar, custo pelos limites do plano, comparação com Dots e Muse, implantação em 5 passos e riscos de LGPD",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "claude-duet-agente-proativo",
+    "publicada_em": "2026-12-12"
   }
 ]

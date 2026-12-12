@@ -1,5 +1,37 @@
 [
   {
+    "slug": "claude-duet-agente-proativo",
+    "url": "blog/claude-duet-agente-proativo/",
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "title": "Claude Duet: o agente de IA proativo que trabalha por você",
+    "description": "Claude Duet é o agente de IA proativo da Anthropic que lê e-mail e agenda, faz o resumo do dia e age na nuvem. Veja quem pode usar, o custo e como implantar.",
+    "category": "Agentes e Automacao",
+    "tags": [
+      "claude duet",
+      "claude duet o que é",
+      "agente de ia proativo",
+      "claude duet como usar",
+      "claude duet no brasil",
+      "claude duet preço",
+      "agente de ia da anthropic",
+      "claude duet vs chatgpt dots"
+    ],
+    "image": "img/blog/claude-duet-agente-proativo-hero.webp",
+    "og": "img/blog/og-claude-duet-agente-proativo.jpg",
+    "wordcount": 2400,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "Claude Changelog, Claude Duet is out of research preview, 10/12/2026: https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "The Decoder, Anthropic officially launches Claude Duet in more than 150 countries without a waitlist, 10/12/2026: https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "Digital Trends, Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries, 11/12/2026: https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/",
+      "Dataconomy, Anthropic's Claude Duet Leaves Preview As AI Work Agent Expands, 11/12/2026: https://dataconomy.com/2026/12/11/anthropics-claude-duet-leaves-preview-as-ai-work-agent/",
+      "9to5Google, lançamento da prévia do Claude Duet, 21/10/2026: https://9to5google.com/2026/10/21/claude-duet-anthropic-ai-agent-waitlist",
+      "Techstrong.ai, Anthropic introduces Claude Duet, 21/10/2026: https://techstrong.ai/articles/anthropic-introduces-claude-duet/"
+    ]
+  },
+  {
     "slug": "canva-cora-agente-de-ia",
     "url": "blog/canva-cora-agente-de-ia/",
     "date": "2026-12-11",
