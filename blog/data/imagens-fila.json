@@ -4,8 +4,9 @@
     "prompt": "Cinematic wide shot of a vast futuristic data center hall at night, a colossal luminous AI core sphere of violet and cyan light pulsing at the center, surrounded by floating holographic sound waveforms and translucent video film frames orbiting it like rings, streams of glowing code flowing from server racks into the core, a lone executive silhouette standing on a glass walkway watching in awe, volumetric fog, dramatic rim lighting, reflections on polished floor, sense of power, speed and a new era, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "GPT-6.3 Astra",
     "og_sub": "O que o novo modelo da OpenAI muda na empresa",
-    "status": "pendente",
-    "tentativas": 0
+    "status": "gerada",
+    "tentativas": 1,
+    "gerada_em": "2026-12-13T06:08:32-03:00"
   },
   {
     "slug": "claude-duet-agente-proativo",
