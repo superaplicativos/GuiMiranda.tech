@@ -1,5 +1,13 @@
 [
   {
+    "slug": "gpt-6-3-astra-para-empresas",
+    "prompt": "Cinematic wide shot of a vast futuristic data center hall at night, a colossal luminous AI core sphere of violet and cyan light pulsing at the center, surrounded by floating holographic sound waveforms and translucent video film frames orbiting it like rings, streams of glowing code flowing from server racks into the core, a lone executive silhouette standing on a glass walkway watching in awe, volumetric fog, dramatic rim lighting, reflections on polished floor, sense of power, speed and a new era, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
+    "og_titulo": "GPT-6.3 Astra",
+    "og_sub": "O que o novo modelo da OpenAI muda na empresa",
+    "status": "pendente",
+    "tentativas": 0
+  },
+  {
     "slug": "claude-duet-agente-proativo",
     "prompt": "Cinematic wide shot of a quiet executive office at dawn seen through floor to ceiling glass over a city skyline, the chair empty, while an elegant luminous AI presence made of violet and cyan light streams works by itself, holographic email envelopes, calendar blocks and task cards floating and sorting themselves into neat glowing stacks in mid air, a smartphone on the desk lighting up with a soft morning briefing glow, a distant cloud data center visible as a constellation of lights on the horizon, volumetric fog, dramatic rim lighting, sense of anticipation, calm control and autonomy, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "Claude Duet",

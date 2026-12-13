@@ -1,5 +1,39 @@
 [
   {
+    "slug": "gpt-6-3-astra-para-empresas",
+    "url": "blog/gpt-6-3-astra-para-empresas/",
+    "date": "2026-12-13",
+    "updated": "2026-12-13",
+    "title": "GPT-6.3 Astra: o que o novo modelo da OpenAI muda na empresa",
+    "description": "GPT-6.3 Astra é o novo modelo da OpenAI: entende áudio e vídeo, trabalha por horas no Codex e custa o mesmo na API. Veja o que muda e como usar na empresa.",
+    "category": "IA e Vibe Coding",
+    "tags": [
+      "gpt-6.3 astra",
+      "gpt 6.3 astra o que é",
+      "gpt-6.3 astra preço",
+      "gpt-6.3 astra vs claude",
+      "gpt-6.3 astra benchmarks",
+      "modo persistente codex",
+      "novo modelo da openai",
+      "chatgpt para empresas"
+    ],
+    "image": "img/blog/gpt-6-3-astra-para-empresas-hero.webp",
+    "og": "img/blog/og-gpt-6-3-astra-para-empresas.jpg",
+    "wordcount": 2500,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "OpenAI, Introducing GPT-6.3 Astra, 11/12/2026: https://openai.com/index/introducing-gpt-6-3-astra/",
+      "VentureBeat, OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode, 11/12/2026: https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "Fortune, OpenAI launches a new flagship model, GPT-6.3 Astra, 11/12/2026: https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "MacRumors, OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship, 11/12/2026: https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "MarkTechPost, OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price, 12/12/2026: https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/?amp=1",
+      "OfficeChai, OpenAI Launches GPT 6.3 Astra, Beats Fable 5.2 And Gemini 4 Neon On Most Benchmarks, 12/12/2026: https://officechai.com/ai/gpt-6-3-astra-benchmarks/",
+      "IBTimes UK, Sam Altman Says Please Forgive Us for the Last Model, 12/12/2026: https://www.ibtimes.co.uk/openai-launches-gpt-6-3-astra-after-mixed-reaction-1838338",
+      "Gizmodo, OpenAI Releases GPT-6.3 Astra After Backlash, 11/12/2026: https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978"
+    ]
+  },
+  {
     "slug": "claude-duet-agente-proativo",
     "url": "blog/claude-duet-agente-proativo/",
     "date": "2026-12-12",

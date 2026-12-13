@@ -251,5 +251,16 @@
     "status": "publicada",
     "slug": "claude-duet-agente-proativo",
     "publicada_em": "2026-12-12"
+  },
+  {
+    "id": "2026-12-13-gpt-6-3-astra",
+    "adicionada_em": "2026-12-13",
+    "noticia": "OpenAI lança o GPT-6.3 Astra (11/12): novo modelo principal com áudio e vídeo nativos, modo persistente no Codex, 25% mais rápido e mesmo preço na API, depois da recepção negativa do GPT-6.2 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "observacao": "Angulo: o que muda para empresas e quem programa, benchmarks contra Claude e Gemini com cautela, riscos e roteiro de teste",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "gpt-6-3-astra-para-empresas",
+    "publicada_em": "2026-12-13"
   }
 ]
