@@ -262,5 +262,16 @@
     "status": "publicada",
     "slug": "gpt-6-3-astra-para-empresas",
     "publicada_em": "2026-12-13"
+  },
+  {
+    "id": "2026-12-14-ai-hulud",
+    "adicionada_em": "2026-12-14",
+    "noticia": "AIR Research Lab revela (10/12) o AI Hulud, campanha ativa que usa tokens roubados do GitHub para plantar arquivos de configuração do Claude Code, Gemini CLI, Cursor e VS Code em cerca de 385 a mais de 400 repositórios e executar um ladrão de credenciais",
+    "link": "https://www.air.security/blog-posts/ai-hulud",
+    "observacao": "Angulo: o agente de programação virou porta de entrada; como saber se foi afetado, ordem certa da limpeza, governança de agentes e LGPD",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "ai-hulud-agentes-de-ia",
+    "publicada_em": "2026-12-14"
   }
 ]

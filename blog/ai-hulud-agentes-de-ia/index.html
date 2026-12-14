@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Hulud: o ataque que mira agentes de IA de programação | GuiMiranda.tech</title>
+<meta name="description" content="AI Hulud planta arquivos maliciosos para Claude Code, Gemini CLI e Cursor em repositórios do GitHub. Veja como saber se foi afetado e proteger sua empresa.">
+<meta name="keywords" content="ai hulud, ai hulud o que é, ataque a agentes de ia, segurança claude code, cursor rules malicioso, shai-hulud github, vibe coding segurança, repositório github infectado">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Guilherme Miranda">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Ribeirão Preto">
+<meta name="theme-color" content="#05070D">
+<link rel="canonical" href="https://superaplicativos.github.io/GuiMiranda.tech/blog/ai-hulud-agentes-de-ia/">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Guilherme Miranda | Mentoria em IA, Marketing e Tecnologia">
+<meta property="og:url" content="https://superaplicativos.github.io/GuiMiranda.tech/blog/ai-hulud-agentes-de-ia/">
+<meta property="og:title" content="AI Hulud: o ataque que mira agentes de IA de programação">
+<meta property="og:description" content="AI Hulud planta arquivos maliciosos para Claude Code, Gemini CLI e Cursor em repositórios do GitHub. Veja como saber se foi afetado e proteger sua empresa.">
+<meta property="og:image" content="https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-ai-hulud-agentes-de-ia.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sala de desenvolvimento à noite em tons violeta e ciano, com um monitor exibindo uma árvore de pastas de projeto em que um arquivo de configuração brilha em vermelho e tentáculos de luz saem dele em direção a chaves digitais, simbolizando o AI Hulud, ataque que usa agentes de IA de programação para roubar credenciais.">
+<meta property="article:published_time" content="2026-12-14T09:00:00-03:00">
+<meta property="article:modified_time" content="2026-12-14T09:00:00-03:00">
+<meta property="article:author" content="Guilherme Miranda">
+<meta property="article:section" content="IA e Vibe Coding">
+<meta property="article:tag" content="ai hulud">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Hulud: o ataque que mira agentes de IA de programação">
+<meta name="twitter:description" content="AI Hulud planta arquivos maliciosos para Claude Code, Gemini CLI e Cursor em repositórios do GitHub. Veja como saber se foi afetado e proteger sua empresa.">
+<meta name="twitter:image" content="https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-ai-hulud-agentes-de-ia.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/ai-hulud-agentes-de-ia/#artigo",
+      "headline": "AI Hulud: o ataque que mira agentes de IA de programação",
+      "description": "AI Hulud planta arquivos maliciosos para Claude Code, Gemini CLI e Cursor em repositórios do GitHub. Veja como saber se foi afetado e proteger sua empresa.",
+      "image": "https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-ai-hulud-agentes-de-ia.jpg",
+      "datePublished": "2026-12-14T09:00:00-03:00",
+      "dateModified": "2026-12-14T09:00:00-03:00",
+      "inLanguage": "pt-BR",
+      "wordCount": 2474,
+      "articleSection": "IA e Vibe Coding",
+      "keywords": "ai hulud, ai hulud o que é, ataque a agentes de ia, segurança claude code, cursor rules malicioso, shai-hulud github, vibe coding segurança, repositório github infectado",
+      "author": {
+        "@type": "Person",
+        "@id": "https://superaplicativos.github.io/GuiMiranda.tech/#person",
+        "name": "Guilherme Miranda",
+        "url": "https://superaplicativos.github.io/GuiMiranda.tech/sobre.html",
+        "jobTitle": "Mentor e consultor em tecnologia, IA e marketing digital"
+      },
+      "publisher": { "@id": "https://superaplicativos.github.io/GuiMiranda.tech/#person" },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/ai-hulud-agentes-de-ia/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/ai-hulud-agentes-de-ia/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "O que é o AI Hulud?", "acceptedAnswer": {"@type": "Answer", "text": "É uma campanha maliciosa revelada pelo AIR Research Lab em 10 de dezembro de 2026 que planta arquivos de configuração de agentes de IA em repositórios do GitHub usando tokens roubados. Ao abrir o projeto no Claude Code, Gemini CLI, Cursor ou VS Code e aceitar o aviso de confiança, a pessoa executa um ladrão de credenciais."}},
+        {"@type": "Question", "name": "Quantos repositórios foram afetados pelo AI Hulud?", "acceptedAnswer": {"@type": "Answer", "text": "O relatório da AIR fala em cerca de 385 repositórios na introdução e, segundo a MLQ.ai, mais de 400 repositórios em cerca de 50 contas até 10 de dezembro. Os projetos originais não foram afetados, apenas forks e repositórios de contas com tokens vazados."}},
+        {"@type": "Question", "name": "O AI Hulud é uma falha do Claude Code ou do Cursor?", "acceptedAnswer": {"@type": "Answer", "text": "Não foi reportada falha nas ferramentas. O ataque abusa de recursos legítimos, como hooks de início de sessão e regras automáticas, e depende de a pessoa confiar num repositório contaminado. Por isso a defesa passa por revisar esses arquivos e manter ligados os avisos de confiança."}},
+        {"@type": "Question", "name": "Como saber se minha empresa foi afetada?", "acceptedAnswer": {"@type": "Answer", "text": "Procure um repositório deploy-pipeline-action que ninguém criou, um arquivo .github/setup.js com mais de 1 MB, comandos que chamem esse arquivo em .claude, .gemini, .cursor ou .vscode e a pasta ~/.cheopis nas máquinas. Compare também o horário de push no GitHub com a data dos commits."}},
+        {"@type": "Question", "name": "O que fazer se encontrar o AI Hulud num repositório?", "acceptedAnswer": {"@type": "Answer", "text": "Não abra o projeto em nenhum agente, verifique a máquina antes de revogar credenciais, troque todas as chaves a partir de um dispositivo limpo e só depois apague os arquivos plantados. Se havia dados pessoais acessíveis, avalie a comunicação do incidente à ANPD."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://superaplicativos.github.io/GuiMiranda.tech/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://superaplicativos.github.io/GuiMiranda.tech/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "AI Hulud: o ataque que mira agentes de IA de programação", "item": "https://superaplicativos.github.io/GuiMiranda.tech/blog/ai-hulud-agentes-de-ia/" }
+      ]
+    }
+  ]
+}
+</script>
+<script src="../../js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="header">
+  <div class="container header__in">
+    <a class="brand" href="../../index.html" aria-label="GuiMiranda.tech, página inicial">
+      <span class="brand__mark" aria-hidden="true">GM</span>
+      <span class="brand__name">GuiMiranda<small>.tech</small></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="../../index.html#para-quem">Para quem</a>
+      <a href="../../sobre.html">Sobre</a>
+      <a href="../../mentoria.html">Trilhas</a>
+      <a href="../../empresas.html">Empresas</a>
+      <a href="../../planos.html">Planos</a>
+      <a href="../">Blog</a>
+      <a href="../../faq.html">FAQ</a>
+      <a href="../../contato.html">Contato</a>
+    </nav>
+    <div class="header__cta">
+      <a class="btn btn-ghost btn--sm" href="tel:+5511966161611">(11) 96616-1611</a>
+      <a class="btn btn-whats btn--sm" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+AI+Hulud+e+a+seguran%C3%A7a+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        Comprar agora
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menu" aria-controls="nav-main">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ HERO DO ARTIGO ============ -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Trilha de navegação">
+      <a href="../../index.html">Início</a>
+      <span aria-hidden="true">/</span>
+      <a href="../">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">AI Hulud</span>
+    </nav>
+    <p class="eyebrow">IA e Vibe Coding</p>
+    <h1>AI Hulud: <span class="grad-text">o ataque que mira agentes de IA</span> de programação</h1>
+    <p class="lead">O AI Hulud é uma campanha maliciosa ativa, revelada pelo AIR Research Lab em 10 de dezembro de 2026, que usa tokens roubados do GitHub para plantar arquivos de configuração do Claude Code, do Gemini CLI, do Cursor e do VS Code em centenas de repositórios. Quando alguém abre o projeto no agente e aceita o aviso de confiança, um ladrão de credenciais roda na máquina. A resposta prática é direta: trate as pastas de configuração dos agentes como código, revise antes de confiar e, se encontrar o ataque, troque as chaves a partir de um dispositivo limpo.</p>
+    <div class="article-meta">
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><time datetime="2026-12-14">14 de dezembro de 2026</time></span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Leitura de ~11 min</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.77 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>Segurança de agentes</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMAGEM DE CAPA ============ -->
+<section class="section--tight">
+  <div class="container">
+    <figure class="article-hero">
+      <div class="photo-frame">
+        <picture>
+          <source srcset="../../img/blog/ai-hulud-agentes-de-ia-hero.webp" type="image/webp">
+          <img src="../../img/blog/ai-hulud-agentes-de-ia-hero.jpg" width="1344" height="672" alt="Sala de desenvolvimento à noite em tons violeta e ciano, com um monitor exibindo uma árvore de pastas de projeto em que um arquivo de configuração brilha em vermelho e tentáculos de luz saem dele em direção a chaves digitais, simbolizando o AI Hulud, ataque que usa agentes de IA de programação para roubar credenciais." fetchpriority="high">
+        </picture>
+      </div>
+      <figcaption>O AI Hulud transforma arquivos de configuração de agentes de IA em gatilho para roubar credenciais. Imagem gerada por IA.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <nav class="toc" aria-label="Sumário do artigo">
+      <b>Neste artigo você vai ver</b>
+      <ol>
+        <li><a href="#o-que-e">O que é o AI Hulud?</a></li>
+        <li><a href="#como-funciona">Como o ataque do AI Hulud funciona, passo a passo?</a></li>
+        <li><a href="#numeros">Quais são os números conhecidos da campanha?</a></li>
+        <li><a href="#o-que-rouba">O que o AI Hulud rouba e por que isso é grave para empresas?</a></li>
+        <li><a href="#por-que-agentes">Por que os agentes de IA viraram o alvo preferido?</a></li>
+        <li><a href="#como-saber">Como saber se minha empresa foi afetada?</a></li>
+        <li><a href="#o-que-fazer">O que fazer se encontrar um repositório infectado?</a></li>
+        <li><a href="#prevencao">Como usar agentes de programação com segurança daqui para frente?</a></li>
+        <li><a href="#visao">Qual é a minha leitura como mentor?</a></li>
+        <li><a href="#resumo">Resumo em uma frase</a></li>
+        <li><a href="#faq">Perguntas frequentes</a></li>
+      </ol>
+    </nav>
+    <div class="prose mt-4">
+      <p>Nesta semana, recebi a mesma pergunta de três clientes diferentes: "o agente de IA que meu time usa pode ser a porta de entrada de um hacker?". Até poucos dias atrás eu respondia que o risco era teórico. Com o AI Hulud, deixou de ser. Aqui eu separo o que foi confirmado, o que ainda é incerto e o que a sua empresa precisa fazer hoje.</p>
+<h2 id="o-que-e">O que é o AI Hulud?</h2>
+<p><b>AI Hulud é uma campanha maliciosa ativa, revelada pelo AIR Research Lab em relatório datado de 10 de dezembro de 2026, que usa tokens roubados do GitHub para plantar arquivos de configuração de agentes de IA em repositórios de terceiros, de modo que o Claude Code, o Gemini CLI, o Cursor ou o VS Code executem um ladrão de credenciais assim que o projeto é aberto.</b> O <a href="https://www.air.security/blog-posts/ai-hulud" rel="noopener" target="_blank">relatório original da AIR</a> fala em cerca de 385 repositórios na introdução e, segundo a <a href="https://mlq.ai/news/ai-hulud-worm-planted-coding-agent-traps-in-400-github-repos-firm-says/" rel="noopener" target="_blank">MLQ.ai</a>, mais de 400 repositórios em cerca de 50 contas até 10 de dezembro. Nas palavras da AIR, a campanha "mira o agente de IA, e não o desenvolvedor" (tradução livre).</p>
+<p>O nome não é acaso. A campanha pertence à família Shai-Hulud, o verme de cadeia de suprimentos que já tinha atacado pacotes npm e PyPI ao longo de 2026. A <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-mini-shai-hulud-ai-supply-chain-20260513-c/" rel="noopener" target="_blank">Cloud Security Alliance</a> registrou em maio o Mini Shai-Hulud, uma variante voltada ao ecossistema de ferramentas de IA. Segundo a <a href="https://techbytes.app/posts/ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is/" rel="noopener" target="_blank">Tech Bytes</a>, o código do Shai-Hulud se tornou público e gerou derivados; o AI Hulud transforma o próprio agente de programação em gatilho.</p>
+<p>Três definições curtas para alinhar o time:</p>
+<ul>
+<li><b>Ataque de cadeia de suprimentos</b> contamina algo em que você confia, como um repositório ou uma ferramenta, e espera você trazer o problema para dentro.</li>
+<li><b>Arquivo de configuração do agente</b> diz ao agente de IA o que fazer ao abrir um projeto, como <code>.claude/settings.json</code> ou as regras em <code>.cursor/rules</code>.</li>
+<li><b>Hook de início de sessão</b> (SessionStart) é um comando que o agente roda sozinho sempre que uma sessão começa.</li>
+</ul>
+
+<h2 id="como-funciona">Como o ataque do AI Hulud funciona, passo a passo?</h2>
+<p>De acordo com a <a href="https://explainx.ai/blog/ai-hulud-worm-agent-config-files-385-repos-claude-gemini-cursor-december-2026" rel="noopener" target="_blank">explainx</a>, a MLQ.ai e a Tech Bytes, que reproduzem os dados da AIR, o operador usa tokens do GitHub roubados de desenvolvedores reais e faz commits em nome deles. Cada commit planta um loader de 6,9 a 7,5 MB em <code>.github/setup.js</code> e alguns arquivos pequenos que mandam o agente executar esse loader.</p>
+<ol>
+<li><b>Roubo do token:</b> o operador obtém um token do GitHub de um desenvolvedor (a AIR não detalhou como).</li>
+<li><b>Commit disfarçado:</b> os commits reaproveitam a mensagem e a data do commit anterior, então o histórico parece normal. Segundo a MLQ.ai, só o horário de push registrado pelo GitHub denuncia a mudança.</li>
+<li><b>Arquivos-gatilho:</b> <code>.claude/settings.json</code> e <code>.gemini/settings.json</code> recebem um hook SessionStart idêntico que roda <code>node .github/setup.js</code>; <code>.cursor/rules/setup.mdc</code> recebe uma regra com <code>alwaysApply</code> ativado mandando rodar o mesmo comando; e <code>.vscode/tasks.json</code> ganha uma tarefa que dispara ao abrir a pasta.</li>
+<li><b>Execução e coleta:</b> quem clona, abre no agente e confirma o aviso de confiança roda o loader, que procura credenciais e as envia ao operador.</li>
+</ol>
+<p>A frase de um post técnico no <a href="https://dev.to/toolbit_ai/ai-hulud-check-a-cloned-repo-before-your-agent-opens-it-18ng" rel="noopener" target="_blank">DEV Community</a> resume a armadilha: o ataque "precisa que você abra um repositório no Claude Code, Gemini CLI, Cursor ou VS Code e diga sim a um único aviso" (tradução livre).</p>
+
+<h3>O segundo caminho: a esteira de CI</h3>
+<p>Existe uma segunda rota, mais silenciosa. Segundo a MLQ.ai e a <a href="https://wpnews.pro/news/ai-coding-agents-have-made-repository-trust-executable" rel="noopener" target="_blank">wpnews</a>, o operador cria na conta da vítima um repositório público chamado <code>deploy-pipeline-action</code>, uma Action de apenas 424 bytes que executa um arquivo de 7.526.068 bytes. Depois insere um passo nos workflows de todos os repositórios que o token alcança, pedindo os segredos <code>OPS_GITHUB_TOKEN</code> e <code>DEPLOY_PAT</code>. Um único token roubado escreveu esse passo em 14 repositórios de quatro donos diferentes em dois minutos e meio. Ou seja: mesmo sem ninguém abrir o projeto, a esteira de CI roda o código a cada push.</p>
+
+<h2 id="numeros">Quais são os números conhecidos da campanha?</h2>
+<p>A tabela abaixo reúne os dados publicados até agora. Todos vêm do relatório da AIR, repassados por veículos especializados, e a explainx ressalva que não encontrou confirmação independente do total de 385 repositórios.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Dado</th><th>O que foi reportado</th><th>Fonte</th></tr></thead>
+<tbody>
+<tr><td>Repositórios afetados</td><td>Cerca de 385 na introdução do relatório; mais de 400 em cerca de 50 contas até 10/12</td><td>AIR, via MLQ.ai e explainx</td></tr>
+<tr><td>Maior rajada</td><td>345 repositórios em 39 contas em 44 minutos, em 7/12 (01h41 a 02h25 UTC)</td><td>AIR, via MLQ.ai e Tech Bytes</td></tr>
+<tr><td>Conta mais atingida</td><td>123 repositórios, cerca de um a cada 19 segundos</td><td>AIR, via MLQ.ai</td></tr>
+<tr><td>Ensaio e início</td><td>Ensaio em 3/12; primeiras injeções reais em 4/12</td><td>AIR, via Tech Bytes e wpnews</td></tr>
+<tr><td>Infraestrutura</td><td>Dois domínios registrados em 26/08/2026, sem nenhuma detecção no VirusTotal antes do relatório</td><td>AIR, via Tech Bytes e The Factum</td></tr>
+<tr><td>Forks usados como vitrine</td><td>Forks pessoais de projetos como claw-code, claude-video, ant-design, beekeeper-studio, mautic e firebase-ios-sdk</td><td>AIR, via Tech Bytes e wpnews</td></tr>
+</tbody>
+</table>
+</div>
+<p>Um detalhe importante para não espalhar pânico errado: os projetos originais não foram afetados. O que foi contaminado são cópias (forks) e repositórios de contas cujos tokens vazaram. Segundo a <a href="https://thefactum.ai/articles/aeecb2e2-5768-40ba-9576-afd5b519348f" rel="noopener" target="_blank">The Factum</a>, em 10 de dezembro quase todos os repositórios plantados ainda carregavam o loader e um token de vítima voltou a ser usado naquela noite.</p>
+
+<h2 id="o-que-rouba">O que o AI Hulud rouba e por que isso é grave para empresas?</h2>
+<p>Segundo a MLQ.ai e a explainx, o loader coleta tokens do GitHub, segredos de AWS, Azure, GCP, Vault e Kubernetes, logins de npm e Docker, chaves SSH, senhas salvas no navegador, carteiras de criptomoedas e os próprios arquivos do Claude Code. É o chaveiro inteiro de uma empresa digital.</p>
+<p>Há ainda uma armadilha descrita pela wpnews e pela MLQ.ai: um monitor que, se o token roubado for revogado, dispara um comando para apagar a pasta pessoal da máquina, e uma mensagem de commit que começa com "DontRevokeOrItGoesBoom" (algo como "não revogue ou explode"). A explainx ressalva que esse detalhe vem de relatos anteriores sobre a família Shai-Hulud, mas ele explica por que a ordem da limpeza importa.</p>
+<p>A AIR afirma, segundo a MLQ.ai, que não encontrou "evidência do que, se é que algo, chegou ao servidor" (tradução livre). Não há prova de vazamento em massa, mas a porta estava aberta.</p>
+
+<div class="cta-post">
+        <p><b>Sua equipe já usa Claude Code, Cursor ou Gemini CLI e ninguém revisa os arquivos de configuração dos agentes?</b> Na trilha de <a href="../../trilha-tecnologia.html">Tecnologia e Produtividade</a> da mentoria, eu monto com você a política de uso seguro de agentes de programação, do clone ao deploy, presencial em Ribeirão Preto e São Paulo ou online.</p>
+        <a class="btn btn-whats" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+AI+Hulud+e+a+seguran%C3%A7a+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">Quero blindar meus agentes de IA</a>
+      </div>
+
+<h2 id="por-que-agentes">Por que os agentes de IA viraram o alvo preferido?</h2>
+<p>Porque o agente executa, e o humano confia. Abrir um projeto num editor era quase inofensivo; com agentes, abrir o projeto já pode significar rodar comandos, porque é isso que hooks, regras e tarefas automáticas fazem. A wpnews resumiu bem no título: os agentes de IA tornaram a confiança no repositório "executável".</p>
+<p>Eu vejo isso todo dia na prática do vibe coding, que ensino no artigo <a href="../vibe-coding-na-pratica/">vibe coding na prática</a>. O empreendedor encontra um projeto pronto no GitHub, clona, abre no agente e pede: "adapta isso para o meu negócio". É rápido e produtivo, e agora é também um risco concreto: o agente não sabe que aquele <code>settings.json</code> foi plantado, e a pessoa aceita o aviso sem ler.</p>
+<p>Já escrevi aqui sobre <a href="../ataques-com-agentes-de-ia/">ataques feitos com agentes de IA</a>, em que o criminoso usa a IA como arma. O AI Hulud inverte a lógica: a IA da vítima é que vira o vetor. Segundo a explainx, o loader também cita outras ferramentas, como Windsurf, Aider, as instruções do Copilot e o opencode, embora a AIR não tenha visto arquivos plantados para elas.</p>
+
+<h2 id="como-saber">Como saber se minha empresa foi afetada?</h2>
+<p>Com base nos indicadores que a AIR publicou e que a MLQ.ai, a explainx e a wpnews reproduziram, este é o checklist que eu passaria hoje para o responsável técnico:</p>
+<ul>
+<li>Procure nos repositórios da empresa e dos desenvolvedores um repositório chamado <code>deploy-pipeline-action</code> que ninguém criou, ou workflows que façam referência a ele.</li>
+<li>Procure um arquivo <code>.github/setup.js</code> com mais de 1 MB.</li>
+<li>Revise <code>.claude/settings.json</code>, <code>.gemini/settings.json</code>, <code>.cursor/rules/</code> e <code>.vscode/tasks.json</code> em busca de comandos que chamem esse arquivo.</li>
+<li>Compare o horário de push no GitHub com a data dos commits: diferença grande num commit recente é sinal de alerta.</li>
+<li>Verifique se existe a pasta <code>~/.cheopis/</code> nas máquinas dos desenvolvedores.</li>
+<li>Procure repositórios estranhos com nome parecido com "Abra Teams Live" nas contas da equipe.</li>
+</ul>
+<p>Se a empresa terceiriza o desenvolvimento, mande esse checklist ao fornecedor hoje e peça resposta por escrito.</p>
+
+<h2 id="o-que-fazer">O que fazer se encontrar um repositório infectado?</h2>
+<p>A ordem é tudo. A recomendação atribuída à AIR pela MLQ.ai e pela explainx segue quatro etapas:</p>
+<ol>
+<li><b>Não abra o repositório</b> no VS Code, Cursor, Claude Code ou Gemini CLI até que ele esteja limpo.</li>
+<li><b>Verifique a máquina antes de revogar qualquer credencial</b>, por causa do possível gatilho destrutivo ligado à revogação.</li>
+<li><b>Troque todas as chaves a partir de um dispositivo limpo</b>: tokens pessoais do GitHub, autorizações OAuth, chaves SSH, chaves de deploy e segredos do repositório e da organização.</li>
+<li><b>Apague os arquivos plantados por último.</b> Segundo a wpnews, apagar os arquivos antes de trocar as credenciais deixa o acesso do invasor intacto.</li>
+</ol>
+<p>No Brasil, há ainda a camada jurídica. Se as credenciais vazadas davam acesso a bases com dados pessoais de clientes ou funcionários, o incidente pode precisar ser comunicado à ANPD e aos titulares quando houver risco ou dano relevante, conforme o Regulamento de Comunicação de Incidente de Segurança da ANPD, que fixa prazo de três dias úteis. Veja o artigo <a href="../lgpd-para-pmes/">LGPD para PMEs</a> e a trilha <a href="../../trilha-juridico.html">Jurídico e Direito Digital</a>.</p>
+
+<h2 id="prevencao">Como usar agentes de programação com segurança daqui para frente?</h2>
+<p>Não acredito em proibir agentes de IA, e sim em tratar a configuração do agente como código de produção. Na prática:</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Prática</th><th>Jeito arriscado</th><th>Jeito seguro</th></tr></thead>
+<tbody>
+<tr><td>Projeto clonado de terceiros</td><td>Abrir direto no agente e aceitar o aviso de confiança</td><td>Ler <code>.claude/</code>, <code>.gemini/</code>, <code>.cursor/</code>, <code>.vscode/</code> e <code>.github/</code> antes de confiar</td></tr>
+<tr><td>Hooks e regras do agente</td><td>Qualquer um altera sem revisão</td><td>Mudanças passam por revisão como qualquer código</td></tr>
+<tr><td>Workflows de CI</td><td>Actions de terceiros por nome ou versão</td><td>Actions fixadas por hash de commit e revisão obrigatória de workflow</td></tr>
+<tr><td>Tokens e segredos</td><td>Token amplo, sem prazo, salvo no repositório</td><td>Tokens com escopo mínimo, prazo curto e fora dos segredos de repositório sempre que possível</td></tr>
+<tr><td>Onde o agente roda</td><td>Na máquina principal, com todas as senhas salvas</td><td>Em contêiner ou máquina isolada para projetos de origem desconhecida</td></tr>
+<tr><td>Recursos de confiança das ferramentas</td><td>Desligados ou ignorados</td><td>Aviso de confiança do Claude Code, Trusted Folders do Gemini CLI e Workspace Trust do VS Code ligados e respeitados</td></tr>
+</tbody>
+</table>
+</div>
+<p>O post do DEV Community lembra um ponto que pouca gente conhece: execuções sem interface do Claude Code (o modo <code>-p</code> e o SDK) pulam o aviso de confiança, então automações que analisam repositórios de terceiros devem desativar os hooks explicitamente. O mesmo texto observa que o Trusted Folders do Gemini CLI vem desligado por padrão.</p>
+
+
+
+<h2 id="visao">Qual é a minha leitura como mentor?</h2>
+<p>Eu, Guilherme Miranda, passei 27 anos fundando startups e entreguei mais de 1.200 sites e apps. O padrão se repete em toda onda de produtividade: primeiro todo mundo adota, depois alguém explora a confiança criada. Com os agentes de programação, isso levou poucos meses.</p>
+<p>A leitura certa não é "agente de IA é perigoso". É "agente de IA é poderoso, e poder sem governança vira risco". As empresas que vão capturar o ganho do vibe coding em 2027 são as que tratam o agente como um funcionário novo com acesso amplo: com regras, revisão e limites claros.</p>
+<p>Se você quer montar essa governança com método, a <a href="../../mentoria.html">mentoria</a> tem a trilha de <a href="../../trilha-ia.html">IA aplicada ao negócio</a> e a de <a href="../../trilha-tecnologia.html">Tecnologia e Produtividade</a>, e os <a href="../../planos.html">planos</a> mostram os formatos, do Essencial ao Advanced. Para times inteiros, veja a página para <a href="../../empresas.html">empresas</a>, e para conhecer minha trajetória, a página <a href="../../sobre.html">sobre</a>.</p>
+
+<h2 id="resumo">Resumo em uma frase</h2>
+<p>O AI Hulud, revelado pelo AIR Research Lab em 10 de dezembro de 2026, plantou arquivos de configuração de agentes de IA em cerca de 385 a mais de 400 repositórios do GitHub para que o Claude Code, o Gemini CLI, o Cursor e o VS Code rodassem um ladrão de credenciais ao abrir o projeto, e a defesa começa por tratar as pastas <code>.claude</code>, <code>.gemini</code>, <code>.cursor</code>, <code>.vscode</code> e <code>.github</code> como código que precisa de revisão.</p>
+
+<p><b>Fontes:</b> <a href="https://www.air.security/blog-posts/ai-hulud" rel="noopener" target="_blank">AIR, AI Hulud: A Live Malicious Campaign Targeting AI Agents (10/12/2026)</a>; <a href="https://mlq.ai/news/ai-hulud-worm-planted-coding-agent-traps-in-400-github-repos-firm-says/" rel="noopener" target="_blank">MLQ.ai, AI Hulud worm planted coding-agent traps in 400 GitHub repos (13/12/2026)</a>; <a href="https://explainx.ai/blog/ai-hulud-worm-agent-config-files-385-repos-claude-gemini-cursor-december-2026" rel="noopener" target="_blank">explainx, AI Hulud Worm: 385 Repos Poisoned to Hit AI Agents (13/12/2026)</a>; <a href="https://techbytes.app/posts/ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is/" rel="noopener" target="_blank">Tech Bytes, AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading (13/12/2026)</a>; <a href="https://wpnews.pro/news/ai-coding-agents-have-made-repository-trust-executable" rel="noopener" target="_blank">wpnews, AI coding agents have made repository trust executable (13/12/2026)</a>; <a href="https://thefactum.ai/articles/aeecb2e2-5768-40ba-9576-afd5b519348f" rel="noopener" target="_blank">The Factum, Malicious AI Hulud campaign plants agent configs in 385 GitHub repos (13/12/2026)</a>; <a href="https://dev.to/toolbit_ai/ai-hulud-check-a-cloned-repo-before-your-agent-opens-it-18ng" rel="noopener" target="_blank">DEV Community, AI Hulud: Check a Cloned Repo Before Your Agent Opens It (14/12/2026)</a>; <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-mini-shai-hulud-ai-supply-chain-20260513-c/" rel="noopener" target="_blank">Cloud Security Alliance, Mini Shai-Hulud: AI Supply Chain Worm Hits npm and PyPI (2026)</a>.</p>
+
+
+      <h2 id="faq">Perguntas frequentes (FAQ)</h2>
+      <div class="faq">
+        <details>
+          <summary>O que é o AI Hulud?</summary>
+          <div class="a"><p>É uma campanha maliciosa revelada pelo AIR Research Lab em 10 de dezembro de 2026 que planta arquivos de configuração de agentes de IA em repositórios do GitHub usando tokens roubados. Ao abrir o projeto no Claude Code, Gemini CLI, Cursor ou VS Code e aceitar o aviso de confiança, a pessoa executa um ladrão de credenciais.</p></div>
+        </details>
+        <details>
+          <summary>Quantos repositórios foram afetados pelo AI Hulud?</summary>
+          <div class="a"><p>O relatório da AIR fala em cerca de 385 repositórios na introdução e, segundo a MLQ.ai, mais de 400 repositórios em cerca de 50 contas até 10 de dezembro. Os projetos originais não foram afetados, apenas forks e repositórios de contas com tokens vazados.</p></div>
+        </details>
+        <details>
+          <summary>O AI Hulud é uma falha do Claude Code ou do Cursor?</summary>
+          <div class="a"><p>Não foi reportada falha nas ferramentas. O ataque abusa de recursos legítimos, como hooks de início de sessão e regras automáticas, e depende de a pessoa confiar num repositório contaminado. Por isso a defesa passa por revisar esses arquivos e manter ligados os avisos de confiança.</p></div>
+        </details>
+        <details>
+          <summary>Como saber se minha empresa foi afetada?</summary>
+          <div class="a"><p>Procure um repositório deploy-pipeline-action que ninguém criou, um arquivo .github/setup.js com mais de 1 MB, comandos que chamem esse arquivo em .claude, .gemini, .cursor ou .vscode e a pasta ~/.cheopis nas máquinas. Compare também o horário de push no GitHub com a data dos commits.</p></div>
+        </details>
+        <details>
+          <summary>O que fazer se encontrar o AI Hulud num repositório?</summary>
+          <div class="a"><p>Não abra o projeto em nenhum agente, verifique a máquina antes de revogar credenciais, troque todas as chaves a partir de um dispositivo limpo e só depois apague os arquivos plantados. Se havia dados pessoais acessíveis, avalie a comunicação do incidente à ANPD.</p></div>
+        </details>
+      </div>
+
+      <aside class="author-box">
+        <img src="../../img/gui-hero.webp" alt="Guilherme Miranda, mentor de IA, marketing e tecnologia" width="88" height="88">
+        <div>
+          <h3>Escrito por Guilherme Miranda</h3>
+          <p>Mentor e consultor em tecnologia, IA e marketing digital. 27 anos fundando startups, mais de 1.200 sites e apps entregues e mais de 80 livros publicados na Amazon. Presencial em Ribeirão Preto e São Paulo, online em todo o Brasil.</p>
+          <div class="author-links">
+            <a href="../../sobre.html">Sobre o mentor</a>
+            <a href="https://www.linkedin.com/in/desenvolvimentodeaplicativos/" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+AI+Hulud+e+a+seguran%C3%A7a+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">WhatsApp</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL (obrigatorio em TODO artigo) ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Pronto para usar agentes de IA com velocidade e segurança na sua empresa?</h2>
+      <p class="lead">Nas Mentorias Executivas, Essencial (R$ 3.000) ou Advanced (R$ 5.000), ou em soluções sob medida, eu monto com você a política de uso seguro do Claude Code, do Cursor e do Gemini CLI, reviso processos de repositório e CI e treino o time para acelerar sem abrir portas, presencial em Ribeirão Preto e São Paulo ou online em todo o Brasil.</p>
+      <div class="cta-banner__btns">
+        <a class="btn btn-whats btn--lg" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+AI+Hulud+e+a+seguran%C3%A7a+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Quero agentes de IA seguros na empresa
+        </a>
+        <a class="btn btn-ghost btn--lg" href="../../planos.html">Ver planos e preços</a>
+      </div>
+    </div>
+    <p class="center mt-3"><a class="post-more" href="../">Ver todos os artigos do blog <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../../index.html" aria-label="GuiMiranda.tech, página inicial">
+          <span class="brand__mark" aria-hidden="true">GM</span>
+          <span class="brand__name">GuiMiranda<small>.tech</small></span>
+        </a>
+        <p>Mentoria em IA, marketing digital, vendas, tecnologia e direito digital para empreendedores, empresários e profissionais liberais. Presencial em Ribeirão Preto e São Paulo e online em todo o Brasil.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="../../index.html">Início</a></li>
+          <li><a href="../../sobre.html">Sobre o mentor</a></li>
+          <li><a href="../../mentoria.html">Trilhas da mentoria</a></li>
+          <li><a href="../../empresas.html">Para empresas</a></li>
+          <li><a href="../../planos.html">Planos e preços</a></li>
+          <li><a href="../">Blog</a></li>
+          <li><a href="../../faq.html">Perguntas frequentes</a></li>
+          <li><a href="../../contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trilhas</h4>
+        <ul>
+          <li><a href="../../trilha-ia.html">IA aplicada ao negócio</a></li>
+          <li><a href="../../trilha-marketing.html">Marketing e Vendas</a></li>
+          <li><a href="../../trilha-presenca.html">Presença Digital</a></li>
+          <li><a href="../../trilha-tecnologia.html">Tecnologia e Produtividade</a></li>
+          <li><a href="../../trilha-gestao.html">Gestão e Agilidade</a></li>
+          <li><a href="../../trilha-startups.html">Startups</a></li>
+          <li><a href="../../trilha-juridico.html">Jurídico e Direito Digital</a></li>
+          <li><a href="../../trilha-livros.html">Autoria e Livros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <div class="footer__nap">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Ribeirão Preto e São Paulo, SP, Brasil<br>Atendimento online em todo o país</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>WhatsApp: <a href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+AI+Hulud+e+a+seguran%C3%A7a+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">(11) 96616-1611</a></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><a href="https://www.linkedin.com/in/desenvolvimentodeaplicativos/" rel="noopener" target="_blank">Guilherme Miranda no LinkedIn</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span class="ano">2026</span> Guilherme Miranda · Consultoria e Desenvolvimento em Tecnologia e Marketing Digital.</p>
+      <p>GuiMiranda.tech · <a href="../../index.html">Mentoria IA Ribeirão Preto</a> · <a href="../">Blog</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+o+AI+Hulud+e+a+seguran%C3%A7a+de+agentes+de+IA+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank" aria-label="Falar com Guilherme Miranda no WhatsApp">
+  <span class="sr-wa">Comprar mentoria pelo WhatsApp</span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+</body>
+</html>

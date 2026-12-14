@@ -1,5 +1,39 @@
 [
   {
+    "slug": "ai-hulud-agentes-de-ia",
+    "url": "blog/ai-hulud-agentes-de-ia/",
+    "date": "2026-12-14",
+    "updated": "2026-12-14",
+    "title": "AI Hulud: o ataque que mira agentes de IA de programação",
+    "description": "AI Hulud planta arquivos maliciosos para Claude Code, Gemini CLI e Cursor em repositórios do GitHub. Veja como saber se foi afetado e proteger sua empresa.",
+    "category": "IA e Vibe Coding",
+    "tags": [
+      "ai hulud",
+      "ai hulud o que é",
+      "ataque a agentes de ia",
+      "segurança claude code",
+      "cursor rules malicioso",
+      "shai-hulud github",
+      "vibe coding segurança",
+      "repositório github infectado"
+    ],
+    "image": "img/blog/ai-hulud-agentes-de-ia-hero.webp",
+    "og": "img/blog/og-ai-hulud-agentes-de-ia.jpg",
+    "wordcount": 2474,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "AIR, AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, 10/12/2026: https://www.air.security/blog-posts/ai-hulud",
+      "MLQ.ai, AI Hulud worm planted coding-agent traps in 400 GitHub repos, firm says, 13/12/2026: https://mlq.ai/news/ai-hulud-worm-planted-coding-agent-traps-in-400-github-repos-firm-says/",
+      "explainx, AI Hulud Worm: 385 Repos Poisoned to Hit AI Agents, 13/12/2026: https://explainx.ai/blog/ai-hulud-worm-agent-config-files-385-repos-claude-gemini-cursor-december-2026",
+      "Tech Bytes, AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading, 13/12/2026: https://techbytes.app/posts/ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is/",
+      "wpnews, AI coding agents have made repository trust executable, 13/12/2026: https://wpnews.pro/news/ai-coding-agents-have-made-repository-trust-executable",
+      "The Factum, Malicious AI Hulud campaign plants agent configs in 385 GitHub repos, 13/12/2026: https://thefactum.ai/articles/aeecb2e2-5768-40ba-9576-afd5b519348f",
+      "DEV Community, AI Hulud: Check a Cloned Repo Before Your Agent Opens It, 14/12/2026: https://dev.to/toolbit_ai/ai-hulud-check-a-cloned-repo-before-your-agent-opens-it-18ng",
+      "Cloud Security Alliance, Mini Shai-Hulud: AI Supply Chain Worm Hits npm and PyPI, 2026: https://labs.cloudsecurityalliance.org/research/csa-research-note-mini-shai-hulud-ai-supply-chain-20260513-c/"
+    ]
+  },
+  {
     "slug": "gpt-6-3-astra-para-empresas",
     "url": "blog/gpt-6-3-astra-para-empresas/",
     "date": "2026-12-13",
