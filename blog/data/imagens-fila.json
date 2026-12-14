@@ -4,8 +4,9 @@
     "prompt": "Cinematic wide shot of a dark software developer workspace at night, a large curved monitor showing a glowing tree of project folders where one small configuration file pulses with ominous red light, thin luminous tentacles of red and violet light slithering out of the screen like a giant sand worm rising from code dunes, reaching toward floating translucent digital keys, padlocks and cloud server icons that hover in the air, a developer silhouette leaning back in alarm, violet and cyan neon rim lighting, volumetric fog, reflections on glass desk, tension, danger and urgency, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "AI Hulud",
     "og_sub": "O ataque que mira agentes de IA de programação",
-    "status": "pendente",
-    "tentativas": 0
+    "status": "gerada",
+    "tentativas": 1,
+    "gerada_em": "2026-12-14T06:11:13-03:00"
   },
   {
     "slug": "gpt-6-3-astra-para-empresas",
