@@ -1,5 +1,37 @@
 [
   {
+    "slug": "openai-skydive-chatgpt-mac",
+    "url": "blog/openai-skydive-chatgpt-mac/",
+    "date": "2026-12-15",
+    "updated": "2026-12-15",
+    "title": "OpenAI Skydive: o ChatGPT que controla seu Mac por voz",
+    "description": "OpenAI Skydive faz o ChatGPT ver a tela e operar o Mac por voz, 17 vezes mais rápido. Veja planos, limites, privacidade e o que muda na rotina da sua empresa.",
+    "category": "Agentes e Automação",
+    "tags": [
+      "openai skydive",
+      "skydive chatgpt",
+      "chatgpt controla o mac",
+      "o que é o skydive da openai",
+      "chatgpt por voz no computador",
+      "agente de ia no mac",
+      "computer use chatgpt",
+      "skydive no brasil"
+    ],
+    "image": "img/blog/openai-skydive-chatgpt-mac-hero.webp",
+    "og": "img/blog/og-openai-skydive-chatgpt-mac.jpg",
+    "wordcount": 2491,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "OpenAI, Meet Skydive, 14/12/2026: https://openai.com/index/meet-skydive/",
+      "OpenAI no X, anúncio de disponibilidade do Skydive, 14/12/2026: https://x.com/OpenAI/status/2132557299093017008",
+      "9to5Mac, OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT, 14/12/2026: https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+      "MacRumors, OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT, 14/12/2026: https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+      "Cult of Mac, OpenAI's Skydive controls Macs at lightning-speed, 14/12/2026: https://www.cultofmac.com/news/openai-skydive-ai-agent-on-mac-demo",
+      "OpenAI Developer Community, Meet Skydive: Use your computer at the speed of thought, 14/12/2026: https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
+    ]
+  },
+  {
     "slug": "ai-hulud-agentes-de-ia",
     "url": "blog/ai-hulud-agentes-de-ia/",
     "date": "2026-12-14",

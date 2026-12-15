@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-15-openai-skydive",
+    "adicionada_em": "2026-12-15",
+    "noticia": "OpenAI lança o Skydive (14/12), interface do ChatGPT para macOS que vê a tela e opera o Mac por voz ou texto em tempo real, de 17 a 26 vezes mais rápida que o computer use anterior, para assinantes Pro fora de EEE, Reino Unido e Suíça e Business Premium no mundo todo",
+    "link": "https://openai.com/index/meet-skydive/",
+    "observacao": "Angulo: o que muda para a empresa brasileira, planos e limites, privacidade e LGPD, onde testar e onde não usar",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "openai-skydive-chatgpt-mac",
+    "publicada_em": "2026-12-15"
+  },
+  {
     "id": "2026-11-20-agentes-ia-bancos",
     "adicionada_em": "2026-11-20",
     "noticia": "Citi, PNC e Citizens atualizam contratos e passam ao cliente a responsabilidade por transações feitas por agentes de IA de terceiros",
