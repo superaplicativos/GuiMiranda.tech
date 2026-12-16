@@ -1,5 +1,38 @@
 [
   {
+    "slug": "chatbots-de-ia-no-whatsapp",
+    "url": "blog/chatbots-de-ia-no-whatsapp/",
+    "date": "2026-12-16",
+    "updated": "2026-12-16",
+    "title": "Chatbots de IA no WhatsApp: Cade e Reino Unido enquadram a Meta",
+    "description": "Chatbots de IA no WhatsApp: o Cade abriu processo e o Reino Unido obrigou a Meta a liberar IAs rivais. Veja o que muda para sua empresa e o que fazer agora.",
+    "category": "Agentes e Automação",
+    "tags": [
+      "chatbots de ia no whatsapp",
+      "cade meta whatsapp",
+      "chatbot de ia no whatsapp é permitido",
+      "whatsapp business api ia",
+      "cma meta whatsapp agentes de ia",
+      "meta proíbe chatgpt no whatsapp",
+      "assistente de ia no whatsapp empresa",
+      "processo do cade contra a meta"
+    ],
+    "image": "img/blog/chatbots-de-ia-no-whatsapp-hero.webp",
+    "og": "img/blog/og-chatbots-de-ia-no-whatsapp.jpg",
+    "wordcount": 2432,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "GOV.UK, CMA, Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK, atualizado em 14/12/2026: https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+      "Mobile Time, Cade apura conduta da Meta que limita concorrência em IA, 14/12/2026: https://www.mobiletime.com.br/noticias/14/12/2026/cade-whatsapp-assist-ia/",
+      "CNN Brasil, Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp, 13/12/2026: https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/cade-abre-processo-contra-meta-por-barrar-ias-de-concorrentes-no-whatsapp/",
+      "CNN Brasil, Cade nega recurso da Meta e mantém chatbots de IA no WhatsApp, 04/03/2026: https://www.cnnbrasil.com.br/economia/money/negocios/cade-mantem-medida-preventiva-que-obriga-meta-a-permitir-chatbots-de-ia-no-whatsapp/",
+      "TechCrunch, Brazil orders Meta to suspend policy banning third-party AI chatbots from WhatsApp, 13/01/2026: https://techcrunch.com/2026/01/13/brazil-orders-meta-to-suspend-policy-banning-third-party-ai-chatbots-from-whatsapp",
+      "PPC Land, CMA forces Meta to treat rival AI agents like any other WhatsApp business, 15/12/2026: https://ppc.land/cma-forces-meta-to-treat-rival-ai-agents-like-any-other-whatsapp-business/",
+      "Resultsense, CMA orders Meta to keep WhatsApp open to AI rivals, 15/12/2026: https://www.resultsense.com/news/2026-12-15-cma-interim-measures-meta-whatsapp-ai-agents/"
+    ]
+  },
+  {
     "slug": "openai-skydive-chatgpt-mac",
     "url": "blog/openai-skydive-chatgpt-mac/",
     "date": "2026-12-15",

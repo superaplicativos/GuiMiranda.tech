@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-16-cade-cma-whatsapp-ia",
+    "adicionada_em": "2026-12-16",
+    "noticia": "Cade abre processo administrativo contra WhatsApp e Facebook (11/12, DOU 14/12) por restringir IAs concorrentes, e a CMA do Reino Unido impõe medidas cautelares (14/12) obrigando a Meta a tratar assistentes e agentes de IA rivais como qualquer outra empresa na WhatsApp Business Platform",
+    "link": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+    "observacao": "Angulo: empresa que usa IA para atender clientes no WhatsApp não foi proibida; o que muda em preço, fornecedor, dependência de canal, contratos e LGPD",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "chatbots-de-ia-no-whatsapp",
+    "publicada_em": "2026-12-16"
+  },
+  {
     "id": "2026-12-15-openai-skydive",
     "adicionada_em": "2026-12-15",
     "noticia": "OpenAI lança o Skydive (14/12), interface do ChatGPT para macOS que vê a tela e opera o Mac por voz ou texto em tempo real, de 17 a 26 vezes mais rápida que o computer use anterior, para assinantes Pro fora de EEE, Reino Unido e Suíça e Business Premium no mundo todo",
