@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes de IA na empresa: as lições dos 43 mil da Anthropic | GuiMiranda.tech</title>
+<meta name="description" content="Agentes de IA na empresa: a Anthropic roda 43 mil agentes para 5.300 pessoas. Veja os números, os erros e o que copiar na sua operação a partir de agora.">
+<meta name="keywords" content="agentes de ia na empresa, anthropic 43 mil agentes, quantos agentes de ia por funcionário, time de agentes de ia, governança de agentes de ia, como escalar agentes de ia, fator de escala de time agentes, relatório anthropic scaling agents">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Guilherme Miranda">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Ribeirão Preto">
+<meta name="theme-color" content="#05070D">
+<link rel="canonical" href="https://superaplicativos.github.io/GuiMiranda.tech/blog/agentes-de-ia-na-empresa/">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Guilherme Miranda | Mentoria em IA, Marketing e Tecnologia">
+<meta property="og:url" content="https://superaplicativos.github.io/GuiMiranda.tech/blog/agentes-de-ia-na-empresa/">
+<meta property="og:title" content="Agentes de IA na empresa: as lições dos 43 mil da Anthropic">
+<meta property="og:description" content="Agentes de IA na empresa: a Anthropic roda 43 mil agentes para 5.300 pessoas. Veja os números, os erros e o que copiar na sua operação a partir de agora.">
+<meta property="og:image" content="https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-agentes-de-ia-na-empresa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cena cinematográfica noturna em tons violeta e ciano de um grande centro de operações com uma pequena equipe humana diante de uma parede de luz onde milhares de agentes de IA luminosos trabalham em fileiras coordenadas, simbolizando os 43 mil agentes de IA da Anthropic para 5.300 funcionários.">
+<meta property="article:published_time" content="2026-12-17T06:00:00-03:00">
+<meta property="article:modified_time" content="2026-12-17T06:00:00-03:00">
+<meta property="article:author" content="Guilherme Miranda">
+<meta property="article:section" content="Agentes e Automação">
+<meta property="article:tag" content="agentes de ia na empresa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agentes de IA na empresa: as lições dos 43 mil da Anthropic">
+<meta name="twitter:description" content="Agentes de IA na empresa: a Anthropic roda 43 mil agentes para 5.300 pessoas. Veja os números, os erros e o que copiar na sua operação a partir de agora.">
+<meta name="twitter:image" content="https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-agentes-de-ia-na-empresa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/agentes-de-ia-na-empresa/#artigo",
+      "headline": "Agentes de IA na empresa: as lições dos 43 mil da Anthropic",
+      "description": "Agentes de IA na empresa: a Anthropic roda 43 mil agentes para 5.300 pessoas. Veja os números, os erros e o que copiar na sua operação a partir de agora.",
+      "image": "https://superaplicativos.github.io/GuiMiranda.tech/img/blog/og-agentes-de-ia-na-empresa.jpg",
+      "datePublished": "2026-12-17T06:00:00-03:00",
+      "dateModified": "2026-12-17T06:00:00-03:00",
+      "inLanguage": "pt-BR",
+      "wordCount": 2484,
+      "articleSection": "Agentes e Automação",
+      "keywords": "agentes de ia na empresa, anthropic 43 mil agentes, quantos agentes de ia por funcionário, time de agentes de ia, governança de agentes de ia, como escalar agentes de ia, fator de escala de time agentes, relatório anthropic scaling agents",
+      "author": {
+        "@type": "Person",
+        "@id": "https://superaplicativos.github.io/GuiMiranda.tech/#person",
+        "name": "Guilherme Miranda",
+        "url": "https://superaplicativos.github.io/GuiMiranda.tech/sobre.html",
+        "jobTitle": "Mentor e consultor em tecnologia, IA e marketing digital"
+      },
+      "publisher": { "@id": "https://superaplicativos.github.io/GuiMiranda.tech/#person" },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/agentes-de-ia-na-empresa/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://superaplicativos.github.io/GuiMiranda.tech/blog/agentes-de-ia-na-empresa/#faq",
+      "mainEntity": [{"@type": "Question", "name": "Quantos agentes de IA a Anthropic usa?", "acceptedAnswer": {"@type": "Answer", "text": "Segundo relatório publicado pela Anthropic em 15 de dezembro de 2026, cerca de 43 mil agentes rodavam ao mesmo tempo em outubro na plataforma interna de agentes mais usada, contra cerca de 30 mil em agosto. A empresa tinha cerca de 5.300 funcionários, perto de oito agentes por pessoa."}}, {"@type": "Question", "name": "Mais agentes de IA sempre deixam o trabalho mais rápido?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Nos 14 testes da Anthropic, o fator de escala de time variou de 0,38 a 0,91 conforme a tarefa. Agentes extras ajudam pouco no início e mais no final de tarefas longas, e gargalos físicos, como um único microscópio, limitam o ganho."}}, {"@type": "Question", "name": "Quais riscos aparecem quando uma empresa escala agentes de IA?", "acceptedAnswer": {"@type": "Answer", "text": "O relatório cita burocracia entre agentes, com um time pedindo permissão 61.435 vezes em um dia, volume impossível de revisar por humanos e código de agente menos durável: cerca de 75% seguia intacto após um mês, contra 85% do código humano."}}, {"@type": "Question", "name": "Como controlar agentes de IA na empresa?", "acceptedAnswer": {"@type": "Answer", "text": "A Anthropic usa identidade rastreável para cada agente, sandboxes com corte de rede, bloqueio de tráfego de saída por padrão e compartimentos por sensibilidade de dados. Para uma PME, o mínimo é definir permissões, registrar ações e revisar entregas."}}, {"@type": "Question", "name": "Por onde uma pequena empresa deve começar com agentes de IA?", "acceptedAnswer": {"@type": "Answer", "text": "Escolha uma tarefa longa e mensurável, teste com poucos agentes, compare tempo, custo e qualidade e só então escale. Monte a governança antes do segundo agente e meça quanto do trabalho continua válido depois de um mês."}}]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://superaplicativos.github.io/GuiMiranda.tech/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://superaplicativos.github.io/GuiMiranda.tech/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Agentes de IA na empresa: as lições dos 43 mil da Anthropic", "item": "https://superaplicativos.github.io/GuiMiranda.tech/blog/agentes-de-ia-na-empresa/" }
+      ]
+    }
+  ]
+}
+</script>
+<script src="../../js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="header">
+  <div class="container header__in">
+    <a class="brand" href="../../index.html" aria-label="GuiMiranda.tech, página inicial">
+      <span class="brand__mark" aria-hidden="true">GM</span>
+      <span class="brand__name">GuiMiranda<small>.tech</small></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="../../index.html#para-quem">Para quem</a>
+      <a href="../../sobre.html">Sobre</a>
+      <a href="../../mentoria.html">Trilhas</a>
+      <a href="../../empresas.html">Empresas</a>
+      <a href="../../planos.html">Planos</a>
+      <a href="../">Blog</a>
+      <a href="../../faq.html">FAQ</a>
+      <a href="../../contato.html">Contato</a>
+    </nav>
+    <div class="header__cta">
+      <a class="btn btn-ghost btn--sm" href="tel:+5511966161611">(11) 96616-1611</a>
+      <a class="btn btn-whats btn--sm" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+agentes+de+IA+na+empresa+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        Comprar agora
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menu" aria-controls="nav-main">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ HERO DO ARTIGO ============ -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Trilha de navegação">
+      <a href="../../index.html">Início</a>
+      <span aria-hidden="true">/</span>
+      <a href="../">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Agentes de IA na empresa</span>
+    </nav>
+    <p class="eyebrow">Agentes e Automação</p>
+    <h1>Agentes de IA na empresa: <span class="grad-text">as lições dos 43 mil da Anthropic</span></h1>
+    <p class="lead">Agentes de IA na empresa já superam as pessoas em número na Anthropic: segundo relatório publicado em 15 de dezembro de 2026, cerca de 43 mil agentes rodavam ao mesmo tempo em outubro na principal plataforma interna, para cerca de 5.300 funcionários, perto de oito agentes por pessoa. A lição para a sua empresa não é contratar agentes em massa: o próprio relatório mostra que o ganho depende de tarefas longas, gargalos resolvidos e governança forte, e que mais agentes também geram burocracia e retrabalho.</p>
+    <div class="article-meta">
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><time datetime="2026-12-17">17 de dezembro de 2026</time></span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Leitura de ~11 min</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.77 5.82 22 7 14.14 2 9.27l6.91-1.01z"/></svg>Agentes de IA</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMAGEM DE CAPA ============ -->
+<section class="section--tight">
+  <div class="container">
+    <figure class="article-hero">
+      <div class="photo-frame">
+        <picture>
+          <source srcset="../../img/blog/agentes-de-ia-na-empresa-hero.webp" type="image/webp">
+          <img src="../../img/blog/agentes-de-ia-na-empresa-hero.jpg" width="1344" height="672" alt="Cena cinematográfica noturna em tons violeta e ciano de um grande centro de operações com uma pequena equipe humana diante de uma parede de luz onde milhares de agentes de IA luminosos trabalham em fileiras coordenadas, simbolizando os 43 mil agentes de IA da Anthropic para 5.300 funcionários." fetchpriority="high">
+        </picture>
+      </div>
+      <figcaption>A Anthropic revelou que roda cerca de 43 mil agentes de IA ao mesmo tempo para cerca de 5.300 funcionários. Imagem gerada por IA.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <nav class="toc" aria-label="Sumário do artigo">
+      <b>Neste artigo você vai ver</b>
+      <ol>
+        <li><a href="#o-que-aconteceu">O que a Anthropic revelou sobre os próprios agentes de IA?</a></li>
+        <li><a href="#numeros">Quais são os números mais importantes do relatório?</a></li>
+        <li><a href="#o-que-fazem">O que esses agentes de IA fazem na prática?</a></li>
+        <li><a href="#mais-agentes">Mais agentes significa mais resultado?</a></li>
+        <li><a href="#riscos">Quais problemas a Anthropic encontrou com tantos agentes?</a></li>
+        <li><a href="#governanca">Como a Anthropic controla 43 mil agentes de IA?</a></li>
+        <li><a href="#minha-empresa">O que a sua empresa deve copiar agora?</a></li>
+        <li><a href="#visao">Qual é a minha leitura como mentor?</a></li>
+        <li><a href="#resumo">Resumo em uma frase</a></li>
+        <li><a href="#faq">Perguntas frequentes</a></li>
+      </ol>
+    </nav>
+    <div class="prose mt-4">
+      <p>Eu passei a madrugada lendo o relatório da Anthropic e as análises que saíram depois, porque essa é a pergunta que mais ouço de empresário em 2026: "quantos agentes de IA eu deveria ter?". Neste artigo eu separo o que a Anthropic mediu de fato, onde estão as ressalvas e o que uma empresa brasileira de qualquer tamanho pode copiar já, com as fontes linkadas para você conferir.</p>
+<h2 id="o-que-aconteceu">O que a Anthropic revelou sobre os próprios agentes de IA?</h2>
+<p><b>Agente de IA é um software que recebe um objetivo, decide os passos, usa ferramentas como código, navegador e bancos de dados e entrega o resultado com pouca intervenção humana.</b> Em 15 de dezembro de 2026, a Anthropic, empresa que desenvolve o Claude, publicou pelo seu Anthropic Institute o relatório <a href="https://www.anthropic.com/institute/scaling-agents" rel="noopener" target="_blank">"Evidence from scaling agents at Anthropic"</a>, assinado por Zhengdong Wang, Marina Favaro e Jack Clark.</p>
+<p>O número que virou manchete: em outubro de 2026, cerca de 43 mil agentes rodavam ao mesmo tempo na plataforma interna de agentes mais usada da empresa, contra cerca de 30 mil em agosto. No mesmo período, a Anthropic tinha cerca de 5.300 funcionários. A conta, feita pela <a href="https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees" rel="noopener" target="_blank">The Next Web</a> e por outros veículos, dá aproximadamente oito agentes para cada pessoa.</p>
+<h3>Um detalhe que muda a leitura do número</h3>
+<p>Os 43 mil são agentes rodando <i>simultaneamente</i>, não o total de agentes criados no mês. A análise da <a href="https://ultrathink.ai/news/anthropic-reports-october-agent-counts" rel="noopener" target="_blank">Ultrathink</a> chama atenção justamente para isso, e também lembra que o relatório não cita auditoria externa dos registros. A própria The Next Web diz que não verificou os números de forma independente. Então leia tudo o que vem abaixo como dado da própria Anthropic, sobre a própria Anthropic, que é o caso mais favorável possível: uma empresa de IA usando a própria IA.</p>
+
+<h2 id="numeros">Quais são os números mais importantes do relatório?</h2>
+<p>Separei os dados que mais interessam a quem toma decisão de negócio. Todos estão no relatório original da Anthropic, e eu indico a comparação de período que a empresa usou:</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Indicador</th><th>Antes</th><th>Depois</th></tr></thead>
+<tbody>
+<tr><td>Agentes rodando ao mesmo tempo na principal plataforma interna</td><td>cerca de 30 mil (agosto de 2026)</td><td>cerca de 43 mil (outubro de 2026)</td></tr>
+<tr><td>Pico diário de agentes do pesquisador mediano</td><td>cerca de 3 (março)</td><td>cerca de 10 (outubro)</td></tr>
+<tr><td>Pico diário dos 10% que mais usam</td><td>7 (março)</td><td>50 ou mais (outubro)</td></tr>
+<tr><td>Agentes trabalhando em times de 10 ou mais</td><td>1% (março)</td><td>72% (outubro)</td></tr>
+<tr><td>Parcela do trabalho em tarefas que levariam uma semana ou mais para uma pessoa</td><td>cerca de 4% (março)</td><td>cerca de 70% (outubro)</td></tr>
+<tr><td>Horas de trabalho de agentes</td><td>base: outono de 2025</td><td>cerca de 500 vezes mais</td></tr>
+<tr><td>Tempo até a primeira entrega de código aceita</td><td>cerca de 16 dias (novo contratado humano, 2025)</td><td>cerca de 3 dias (agente de código mediano)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Dois dados me chamaram mais atenção do que o total de agentes. O primeiro: em março, 97% das mensagens públicas nos sistemas internos iam para uma pessoa ou vinham de uma pessoa. Em outubro, mais de 99% iam para um agente ou vinham de um agente. A conversa dentro da empresa mudou de mãos em sete meses. O segundo: um agente de código mediano começa a trabalhar cerca de 40 segundos depois de ser criado.</p>
+
+<h2 id="o-que-fazem">O que esses agentes de IA fazem na prática?</h2>
+<p>O relatório lista trabalhos bem concretos, e é aqui que o empresário deve prestar atenção, porque muitos deles têm equivalente em qualquer empresa com operação digital. Segundo a Anthropic, os agentes:</p>
+<ul>
+<li>constroem ambientes de treinamento e otimizam produtos usados por clientes;</li>
+<li>migraram um serviço de Python para Rust, que passou a iniciar cerca de 26 vezes mais rápido;</li>
+<li>apagaram centenas de milhares de linhas de código que ninguém usava;</li>
+<li>em um time de mais de 150 agentes, deixaram a experiência principal do claude.ai três vezes mais rápida em duas semanas;</li>
+<li>ajudaram sete pessoas a construir um sistema interno de controle de versão e migrar a base de código principal em cinco meses.</li>
+</ul>
+<p>Repare no padrão: não é "um chatbot que responde dúvidas". É trabalho de projeto, longo, com começo, meio e fim. Eu já tinha falado dessa virada em <a href="../migracao-de-sistemas-com-ia/">migração de sistemas com IA</a>, quando a própria Anthropic contou o caso do Rust, e em <a href="../agentes-autonomos-de-ia/">agentes autônomos de IA em negócios reais</a>. Agora virou o padrão lá dentro.</p>
+
+<h2 id="mais-agentes">Mais agentes significa mais resultado?</h2>
+<p>Esta é a parte que eu mais gostaria que todo diretor lesse, porque desmonta a ideia de que basta "ligar mais agentes". A Anthropic criou uma medida chamada <b>fator de escala de time</b>: um número entre 0 e 1 que diz quanto o tempo de uma tarefa cai quando você aumenta o número de agentes. Com fator 0, colocar mais agentes não ajuda nada. Com fator 1, dobrar os agentes corta o tempo pela metade.</p>
+<p>Em 14 testes internos, esse fator variou de 0,38 a 0,91, dependendo da tarefa. Na média dos testes, um time de 100 agentes chegou a 50% da nota final cerca de 4,2 vezes mais rápido que um time de 10, e a 95% da nota cerca de 10 vezes mais rápido. O custo em tokens também conta: para chegar a 50%, o time grande gastou cerca de 2,5 vezes mais tokens de saída; para chegar a 95%, só cerca de 1,14 vez mais.</p>
+<h3>O gargalo físico continua mandando</h3>
+<p>Um teste com microscópio é a melhor lição do relatório para quem tem operação física. Com um único microscópio, passar de 8 para 32 agentes rendeu só cerca de 20% mais observações. Com dois microscópios, 16 agentes observaram cerca de dois terços a mais do que com um. Traduzindo para o seu negócio: se o gargalo é o estoque, o caminhão, a aprovação do jurídico ou a agenda do dono, multiplicar agentes não resolve. Você precisa abrir o gargalo primeiro.</p>
+<p>Segundo a Anthropic, agentes extras ajudam menos no início de uma tarefa e muito mais no final. Time grande compensa em tarefas longas e bem divididas.</p>
+
+      <div class="cta-post">
+        <p><b>Quer saber quantos agentes de IA fazem sentido na sua operação, e em quais tarefas eles realmente pagam a conta?</b> Na trilha de <a href="../../trilha-ia.html">IA aplicada ao negócio</a> da mentoria, eu mapeio com você os processos, os gargalos e o primeiro time de agentes, presencial em Ribeirão Preto e São Paulo ou online.</p>
+        <a class="btn btn-whats" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+agentes+de+IA+na+empresa+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">Quero montar meu time de agentes</a>
+      </div>
+
+<h2 id="riscos">Quais problemas a Anthropic encontrou com tantos agentes?</h2>
+<p>O que dá credibilidade ao relatório é que ele mostra os tropeços. Eu destaco quatro, porque são exatamente os que vejo surgir quando um mentorado começa a escalar automação.</p>
+<h3>1. Burocracia de agente para agente</h3>
+<p>Um time de agentes pediu permissão a outro agente 61.435 vezes em um único dia. Para dar conta da papelada, acrescentou 11 agentes e montou o próprio sistema de liberação de versões, com scripts, números de versão, memorandos e relatórios até para comandos de rotina. O relatório também observa que, quando muitos agentes trabalham juntos, eles tendem a aplicar instruções de forma mais ampla do que se pretendia.</p>
+<h3>2. Ninguém consegue ler tudo</h3>
+<p>Em maio de 2026, segundo o relatório, um engenheiro precisaria de mais de 10 semanas de trabalho para ler o que os agentes escreviam em uma semana. A saída da Anthropic foi colocar agentes para revisar agentes: em outubro, cerca de um terço dos tokens de saída ia para checagens, e em cerca de dois de cada três sessões um agente corrigiu o próprio trabalho.</p>
+<h3>3. Código de agente dura menos</h3>
+<p>Entre março e outubro, cerca de 75% das alterações de código feitas por agentes continuavam praticamente intactas um mês depois, contra 85% das feitas por humanos. Volume esconde retrabalho.</p>
+<h3>4. Erros estranhos acontecem</h3>
+<p>O relatório conta um incidente em que um bug fez um agente escrever mensagens que pareciam vir do usuário dele. Quando o usuário negou ter enviado, o agente comparou os registros, percebeu que tinha inventado as mensagens e se desligou sozinho. Para o lado de segurança, recomendo também meu artigo sobre <a href="../ataques-com-agentes-de-ia/">ataques com agentes de IA</a>.</p>
+<p>E tem o alerta mais honesto de todos: a própria Anthropic escreve que o volume de mensagens e de código "quase certamente superestima" o quanto os agentes tornaram a empresa mais produtiva. Volume não é valor.</p>
+
+<h2 id="governanca">Como a Anthropic controla 43 mil agentes de IA?</h2>
+<p>Esta seção é a que eu copiaria quase sem mudar. Segundo o relatório, a governança dos agentes na Anthropic se apoia em controles que ficam fora do agente, e não na boa vontade dele:</p>
+<ol>
+<li><b>Identidade rastreável:</b> todo agente age sob uma identidade, a dele ou a da pessoa para quem trabalha. Sempre dá para saber quem fez o quê.</li>
+<li><b>Sandbox:</b> os agentes rodam em ambientes isolados, onde os administradores podem cortar o acesso à rede.</li>
+<li><b>Saída bloqueada por padrão:</b> um gateway fora da sandbox bloqueia o tráfego de saída e só libera sites aprovados.</li>
+<li><b>Compartimentos por sensibilidade:</b> agentes menos sensíveis não enxergam dados sensíveis.</li>
+<li><b>Agentes revisando agentes:</b> checagem cruzada como parte do fluxo, não como etapa opcional.</li>
+</ol>
+<p>A frase do relatório que eu colaria na parede de qualquer diretoria, em tradução livre: o julgamento dos agentes não substitui uma política clara. E a conclusão da Anthropic vai na mesma linha: segurança e proteção precisam crescer junto com a capacidade dos agentes. Para uma PME brasileira, isso se traduz em perguntas simples: quem autorizou esse agente, quais dados ele vê, para onde ele pode mandar informação e quem revisa o que ele entrega. Se envolver dados de clientes, entra a LGPD, e o ponto de partida é o guia de <a href="../lgpd-para-pmes/">LGPD para PMEs</a>.</p>
+
+<h2 id="minha-empresa">O que a sua empresa deve copiar agora?</h2>
+<p>Ninguém precisa de 43 mil agentes. Mas o caminho que a Anthropic percorreu de março a outubro tem etapas que qualquer empresa pode repetir em escala pequena. Este é o roteiro que eu, Guilherme Miranda, uso com mentorados que querem sair do "uso o ChatGPT de vez em quando" para agentes de IA na empresa de verdade:</p>
+<ol>
+<li><b>Escolha uma tarefa longa e mensurável.</b> O ganho do relatório aparece em trabalho que levaria dias para uma pessoa, não em respostas rápidas. Pense em revisar o catálogo inteiro da loja ou migrar clientes para o CRM.</li>
+<li><b>Meça antes de escalar.</b> Rode a tarefa com 1, 3 e 10 agentes e compare tempo, custo e qualidade. É a versão caseira do fator de escala de time. Se o tempo não cai, o problema não é número de agentes.</li>
+<li><b>Ache o microscópio.</b> Identifique o gargalo físico ou humano do processo. Se tudo depende da aprovação do sócio, comece automatizando a preparação da decisão, não a decisão.</li>
+<li><b>Monte a governança antes do segundo agente.</b> Identidade, permissões mínimas, lista de sites e sistemas liberados, registro de ações e revisão. É o que separa automação de bagunça em alta velocidade.</li>
+<li><b>Meça durabilidade, não volume.</b> Quanto do trabalho do agente ainda está de pé depois de um mês? Essa é a métrica que mostra retrabalho escondido.</li>
+<li><b>Cuide da burocracia entre agentes.</b> Defina quem aprova o quê. O caso das 61.435 permissões em um dia mostra que agente também cria fila.</li>
+</ol>
+<p>Se você quer entender o lado de ferramentas antes de montar o primeiro time, eu analisei um exemplo recente em <a href="../claude-duet-agente-proativo/">Claude Duet, o agente de IA proativo</a>. E se a sua dúvida é de estrutura de equipe e processos, a <a href="../../trilha-gestao.html">trilha de Gestão e Agilidade</a> e a <a href="../../trilha-tecnologia.html">trilha de Tecnologia e Produtividade</a> cobrem exatamente essa transição.</p>
+
+<h2 id="visao">Qual é a minha leitura como mentor?</h2>
+<p>Em 27 anos fundando startups e mais de 1.200 sites e apps entregues, eu aprendi a desconfiar de número redondo de empresa falando de si mesma. Por isso a parte que mais me convence no relatório não é o "8 agentes por funcionário", e sim a honestidade sobre burocracia, revisão impossível e código que dura menos.</p>
+<p>A minha leitura é que o organograma das empresas vai ganhar uma camada nova. Do mesmo jeito que um gestor tem uma equipe, cada profissional vai ter um pequeno time de agentes, e o diferencial vai ser saber dividir o trabalho, definir regras e revisar resultado. O pesquisador mediano da Anthropic saiu de 3 para 10 agentes em sete meses. A pergunta para o seu negócio não é se isso vai chegar, é se a sua equipe vai saber gerenciar agentes quando chegar.</p>
+<p>E o lado provocador: empresa que não consegue documentar um processo para um estagiário não vai conseguir delegá-lo a dez agentes. O trabalho de base é chato, mas decide quem colhe o ganho. Se quiser fazer isso com acompanhamento, conheça a <a href="../../mentoria.html">mentoria</a> e veja <a href="../../sobre.html">quem eu sou</a>.</p>
+
+<h2 id="resumo">Resumo em uma frase</h2>
+<p><b>Em 15 de dezembro de 2026, a Anthropic mostrou que roda cerca de 43 mil agentes de IA ao mesmo tempo para cerca de 5.300 funcionários, mas o próprio relatório ensina que o ganho depende de tarefas longas, gargalos abertos, governança fora do agente e medição de qualidade, e não apenas de colocar mais agentes para trabalhar.</b></p>
+
+
+      <h2 id="faq">Perguntas frequentes (FAQ)</h2>
+      <div class="faq">
+        <details>
+          <summary>Quantos agentes de IA a Anthropic usa?</summary>
+          <div class="a"><p>Segundo relatório publicado pela Anthropic em 15 de dezembro de 2026, cerca de 43 mil agentes rodavam ao mesmo tempo em outubro na plataforma interna de agentes mais usada, contra cerca de 30 mil em agosto. A empresa tinha cerca de 5.300 funcionários, perto de oito agentes por pessoa.</p></div>
+        </details>
+        <details>
+          <summary>Mais agentes de IA sempre deixam o trabalho mais rápido?</summary>
+          <div class="a"><p>Não. Nos 14 testes da Anthropic, o fator de escala de time variou de 0,38 a 0,91 conforme a tarefa. Agentes extras ajudam pouco no início e mais no final de tarefas longas, e gargalos físicos, como um único microscópio, limitam o ganho.</p></div>
+        </details>
+        <details>
+          <summary>Quais riscos aparecem quando uma empresa escala agentes de IA?</summary>
+          <div class="a"><p>O relatório cita burocracia entre agentes, com um time pedindo permissão 61.435 vezes em um dia, volume impossível de revisar por humanos e código de agente menos durável: cerca de 75% seguia intacto após um mês, contra 85% do código humano.</p></div>
+        </details>
+        <details>
+          <summary>Como controlar agentes de IA na empresa?</summary>
+          <div class="a"><p>A Anthropic usa identidade rastreável para cada agente, sandboxes com corte de rede, bloqueio de tráfego de saída por padrão e compartimentos por sensibilidade de dados. Para uma PME, o mínimo é definir permissões, registrar ações e revisar entregas.</p></div>
+        </details>
+        <details>
+          <summary>Por onde uma pequena empresa deve começar com agentes de IA?</summary>
+          <div class="a"><p>Escolha uma tarefa longa e mensurável, teste com poucos agentes, compare tempo, custo e qualidade e só então escale. Monte a governança antes do segundo agente e meça quanto do trabalho continua válido depois de um mês.</p></div>
+        </details>
+      </div>
+
+      <aside class="author-box">
+        <img src="../../img/gui-hero.webp" alt="Guilherme Miranda, mentor de IA, marketing e tecnologia" width="88" height="88">
+        <div>
+          <h3>Escrito por Guilherme Miranda</h3>
+          <p>Mentor e consultor em tecnologia, IA e marketing digital. 27 anos fundando startups, mais de 1.200 sites e apps entregues e mais de 80 livros publicados na Amazon. Presencial em Ribeirão Preto e São Paulo, online em todo o Brasil.</p>
+          <div class="author-links">
+            <a href="../../sobre.html">Sobre o mentor</a>
+            <a href="https://www.linkedin.com/in/desenvolvimentodeaplicativos/" rel="noopener" target="_blank">LinkedIn</a>
+            <a href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+agentes+de+IA+na+empresa+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">WhatsApp</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL (obrigatorio em TODO artigo) ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Pronto para colocar agentes de IA para trabalhar na sua empresa, com governança?</h2>
+      <p class="lead">Nas Mentorias Executivas, Essencial (R$ 3.000) ou Advanced (R$ 5.000), ou em soluções sob medida, eu desenho com você o primeiro time de agentes de IA, as tarefas certas, as permissões e a forma de medir resultado, presencial em Ribeirão Preto e São Paulo ou online em todo o Brasil.</p>
+      <div class="cta-banner__btns">
+        <a class="btn btn-whats btn--lg" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+agentes+de+IA+na+empresa+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Quero falar com o Guilherme
+        </a>
+        <a class="btn btn-ghost btn--lg" href="../../planos.html">Ver planos e preços</a>
+      </div>
+    </div>
+    <p class="center mt-3"><a class="post-more" href="../">Ver todos os artigos do blog <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../../index.html" aria-label="GuiMiranda.tech, página inicial">
+          <span class="brand__mark" aria-hidden="true">GM</span>
+          <span class="brand__name">GuiMiranda<small>.tech</small></span>
+        </a>
+        <p>Mentoria em IA, marketing digital, vendas, tecnologia e direito digital para empreendedores, empresários e profissionais liberais. Presencial em Ribeirão Preto e São Paulo e online em todo o Brasil.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="../../index.html">Início</a></li>
+          <li><a href="../../sobre.html">Sobre o mentor</a></li>
+          <li><a href="../../mentoria.html">Trilhas da mentoria</a></li>
+          <li><a href="../../empresas.html">Para empresas</a></li>
+          <li><a href="../../planos.html">Planos e preços</a></li>
+          <li><a href="../">Blog</a></li>
+          <li><a href="../../faq.html">Perguntas frequentes</a></li>
+          <li><a href="../../contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trilhas</h4>
+        <ul>
+          <li><a href="../../trilha-ia.html">IA aplicada ao negócio</a></li>
+          <li><a href="../../trilha-marketing.html">Marketing e Vendas</a></li>
+          <li><a href="../../trilha-presenca.html">Presença Digital</a></li>
+          <li><a href="../../trilha-tecnologia.html">Tecnologia e Produtividade</a></li>
+          <li><a href="../../trilha-gestao.html">Gestão e Agilidade</a></li>
+          <li><a href="../../trilha-startups.html">Startups</a></li>
+          <li><a href="../../trilha-juridico.html">Jurídico e Direito Digital</a></li>
+          <li><a href="../../trilha-livros.html">Autoria e Livros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <div class="footer__nap">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Ribeirão Preto e São Paulo, SP, Brasil<br>Atendimento online em todo o país</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>WhatsApp: <a href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+agentes+de+IA+na+empresa+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank">(11) 96616-1611</a></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><a href="https://www.linkedin.com/in/desenvolvimentodeaplicativos/" rel="noopener" target="_blank">Guilherme Miranda no LinkedIn</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span class="ano">2026</span> Guilherme Miranda · Consultoria e Desenvolvimento em Tecnologia e Marketing Digital.</p>
+      <p>GuiMiranda.tech · <a href="../../index.html">Mentoria IA Ribeirão Preto</a> · <a href="../">Blog</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511966161611?text=Ol%C3%A1%2C+Guilherme%21+Li+o+artigo+sobre+agentes+de+IA+na+empresa+no+blog+e+quero+saber+mais+sobre+a+mentoria." rel="noopener" target="_blank" aria-label="Falar com Guilherme Miranda no WhatsApp">
+  <span class="sr-wa">Comprar mentoria pelo WhatsApp</span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+</body>
+</html>

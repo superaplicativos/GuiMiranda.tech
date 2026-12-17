@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-17-anthropic-scaling-agents",
+    "adicionada_em": "2026-12-17",
+    "noticia": "Anthropic publica o relatório Evidence from scaling agents at Anthropic (15/12/2026): cerca de 43 mil agentes rodando ao mesmo tempo em outubro na principal plataforma interna, para cerca de 5.300 funcionários, com dados de escala de times, governança e falhas",
+    "link": "https://www.anthropic.com/institute/scaling-agents",
+    "observacao": "Angulo: o que empresas e PMEs podem copiar ao escalar agentes de IA, com as ressalvas do próprio relatório",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "agentes-de-ia-na-empresa",
+    "publicada_em": "2026-12-17"
+  },
+  {
     "id": "2026-12-16-cade-cma-whatsapp-ia",
     "adicionada_em": "2026-12-16",
     "noticia": "Cade abre processo administrativo contra WhatsApp e Facebook (11/12, DOU 14/12) por restringir IAs concorrentes, e a CMA do Reino Unido impõe medidas cautelares (14/12) obrigando a Meta a tratar assistentes e agentes de IA rivais como qualquer outra empresa na WhatsApp Business Platform",

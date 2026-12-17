@@ -1,5 +1,35 @@
 [
   {
+    "slug": "agentes-de-ia-na-empresa",
+    "url": "blog/agentes-de-ia-na-empresa/",
+    "date": "2026-12-17",
+    "updated": "2026-12-17",
+    "title": "Agentes de IA na empresa: as lições dos 43 mil da Anthropic",
+    "description": "Agentes de IA na empresa: a Anthropic roda 43 mil agentes para 5.300 pessoas. Veja os números, os erros e o que copiar na sua operação a partir de agora.",
+    "category": "Agentes e Automação",
+    "tags": [
+      "agentes de ia na empresa",
+      "anthropic 43 mil agentes",
+      "quantos agentes de ia por funcionário",
+      "time de agentes de ia",
+      "governança de agentes de ia",
+      "como escalar agentes de ia",
+      "fator de escala de time agentes",
+      "relatório anthropic scaling agents"
+    ],
+    "image": "img/blog/agentes-de-ia-na-empresa-hero.webp",
+    "og": "img/blog/og-agentes-de-ia-na-empresa.jpg",
+    "wordcount": 2484,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "Anthropic Institute, Evidence from scaling agents at Anthropic (Zhengdong Wang, Marina Favaro, Jack Clark), 15/12/2026: https://www.anthropic.com/institute/scaling-agents",
+      "The Next Web, Anthropic now runs 43,000 AI agents at once, eight for every employee, 15/12/2026: https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees",
+      "Ultrathink, Anthropic says about 43,000 agents ran at once in October, against about 5,300 employees, 16/12/2026: https://ultrathink.ai/news/anthropic-reports-october-agent-counts",
+      "DEV Community (Paul Lovelace), Anthropic Runs 43,000 Claude Agents at Once: Team Scaling Factors From 0.38 to 0.91, 16/12/2026: https://dev.to/paullovelace/anthropic-runs-43000-claude-agents-at-once-team-scaling-factors-from-038-to-091-2bem"
+    ]
+  },
+  {
     "slug": "chatbots-de-ia-no-whatsapp",
     "url": "blog/chatbots-de-ia-no-whatsapp/",
     "date": "2026-12-16",
