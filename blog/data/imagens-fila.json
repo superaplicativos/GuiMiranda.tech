@@ -4,9 +4,9 @@
     "prompt": "Cinematic wide shot of a vast futuristic operations hall at night, a small group of five human professionals standing on a glass balcony overlooking an immense floor where thousands of glowing translucent AI agent figures and luminous orbs work in coordinated rows and clusters, streams of light flowing between teams like data rivers, a few agents passing glowing documents to each other, sense of enormous scale and orchestration, violet and cyan neon rim lighting, volumetric haze, reflections on polished floor, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "43 mil agentes de IA",
     "og_sub": "As lições da Anthropic para sua empresa",
-    "status": "pendente",
-    "tentativas": 1,
-    "erro": "Pollinations indisponivel: HTTP Error 401: Unauthorized"
+    "status": "gerada",
+    "tentativas": 2,
+    "gerada_em": "2026-12-17T07:03:00-03:00"
   },
   {
     "slug": "chatbots-de-ia-no-whatsapp",
