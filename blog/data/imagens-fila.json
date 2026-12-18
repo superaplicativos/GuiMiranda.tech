@@ -4,8 +4,9 @@
     "prompt": "Cinematic wide shot of a vast futuristic open-plan office at night, diverse professionals at glass desks working side by side with translucent glowing AI assistant figures, a giant holographic productivity curve rising steeply across the back wall in bright cyan, while a huge luminous balance scale in the foreground tilts heavily toward a stack of glowing company towers and away from a small group of workers, dramatic contrast, sense of hidden undercurrent, rippling light reflections on the polished floor like water, violet and cyan neon rim lighting, volumetric haze, ultra detailed, photorealistic, no text, no letters, no numbers, no logos, no brand marks",
     "og_titulo": "IA e empregos",
     "og_sub": "Produtividade sobe, salário não acompanha",
-    "status": "pendente",
-    "tentativas": 0
+    "status": "gerada",
+    "tentativas": 1,
+    "gerada_em": "2026-12-18T06:07:08-03:00"
   },
   {
     "slug": "agentes-de-ia-na-empresa",
