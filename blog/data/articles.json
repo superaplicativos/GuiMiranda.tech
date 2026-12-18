@@ -1,5 +1,35 @@
 [
   {
+    "slug": "ia-e-empregos-produtividade",
+    "url": "blog/ia-e-empregos-produtividade/",
+    "date": "2026-12-18",
+    "updated": "2026-12-18",
+    "title": "IA e empregos: produtividade sobe e salário não acompanha",
+    "description": "IA e empregos: a Anthropic mostra alta de mais de 20% na produtividade dos setores expostos, sem desemprego visível nem alta de salário. Veja o que fazer.",
+    "category": "Gestão e Negócios",
+    "tags": [
+      "ia e empregos",
+      "a ia vai acabar com empregos",
+      "impacto da ia no mercado de trabalho",
+      "ia e produtividade",
+      "ia aumenta salário",
+      "anthropic economic index dezembro 2026",
+      "relatório undercurrents anthropic",
+      "ia e vagas júnior"
+    ],
+    "image": "img/blog/ia-e-empregos-produtividade-hero.webp",
+    "og": "img/blog/og-ia-e-empregos-produtividade.jpg",
+    "wordcount": 2472,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "Anthropic, Anthropic Economic Index report: Undercurrents, 15/12/2026: https://www.anthropic.com/research/economic-index-december-2026-report",
+      "Fast Company (Peter Saalfield), AI is making workers more productive without leading to higher pay, 12/2026: https://fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay",
+      "Let's Data Science, Anthropic Economic Index Finds Faster Productivity Growth in AI-Exposed US Industries, 12/2026: https://letsdatascience.com/news/anthropic-economic-index-finds-faster-productivity-growth-in-86527b24",
+      "FourWeekMBA, Anthropic: AI Adds 0.3 to 1 Point a Year to US Productivity, 12/2026: https://fourweekmba.com/ai-anthropic-ai-adds-0-3-to-1-point-a-year-to-us-productivity/"
+    ]
+  },
+  {
     "slug": "agentes-de-ia-na-empresa",
     "url": "blog/agentes-de-ia-na-empresa/",
     "date": "2026-12-17",

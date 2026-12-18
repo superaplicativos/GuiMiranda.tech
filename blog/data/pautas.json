@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-18-anthropic-undercurrents-empregos",
+    "adicionada_em": "2026-12-18",
+    "noticia": "Anthropic publica o relatório Anthropic Economic Index: Undercurrents (15/12/2026): setores dos EUA mais expostos à IA têm produtividade mais de 20% maior desde o fim de 2022, contra 3% nos demais, sem efeito visível sobre desemprego e salários, com pressão sobre vagas júnior",
+    "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "observacao": "Angulo: IA e empregos, o que o empresário, o executivo e o profissional brasileiro devem fazer com o ganho de produtividade que não vira salário",
+    "origem": "agente",
+    "status": "publicada",
+    "slug": "ia-e-empregos-produtividade",
+    "publicada_em": "2026-12-18"
+  },
+  {
     "id": "2026-12-17-anthropic-scaling-agents",
     "adicionada_em": "2026-12-17",
     "noticia": "Anthropic publica o relatório Evidence from scaling agents at Anthropic (15/12/2026): cerca de 43 mil agentes rodando ao mesmo tempo em outubro na principal plataforma interna, para cerca de 5.300 funcionários, com dados de escala de times, governança e falhas",
