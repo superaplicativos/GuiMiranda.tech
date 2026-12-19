@@ -1,5 +1,35 @@
 [
   {
+    "slug": "criar-app-com-ia-lovable",
+    "url": "blog/criar-app-com-ia-lovable/",
+    "date": "2026-12-19",
+    "updated": "2026-12-19",
+    "title": "Criar app com IA: Lovable agora publica no iPhone e Android",
+    "description": "Criar app com IA ficou real: a Lovable gera apps nativos para iPhone e Android e publica nas lojas. Veja custos, limites e riscos antes de começar o seu.",
+    "category": "IA e Vibe Coding",
+    "tags": [
+      "criar app com ia",
+      "lovable app nativo",
+      "como criar aplicativo com ia",
+      "vibe coding app ios android",
+      "publicar app na app store com ia",
+      "lovable mobile apps",
+      "criar app sem programar",
+      "app com ia para empresas"
+    ],
+    "image": "img/blog/criar-app-com-ia-lovable-hero.webp",
+    "og": "img/blog/og-criar-app-com-ia-lovable.jpg",
+    "wordcount": 2469,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "TechCrunch (Sarah Perez), Lovable now lets you vibe-code native iOS and Android apps, 17/12/2026: https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "Lovable Documentation, Build iPhone and Android apps with Lovable: https://docs.lovable.dev/features/mobile-apps",
+      "Trending Topics (Jakob Steinschaden), Lovable Now Builds iPhone and Android Apps, but There Are Catches, 17/12/2026: https://www.trendingtopics.eu/lovable-iphone-android-apps-catches/",
+      "ShiftDelete (Hakki Alkan), Lovable Now Builds Native iPhone and Android Apps, 18/12/2026: https://shiftdelete.net/en/lovable-native-iphone-android-apps-app-store-google-play"
+    ]
+  },
+  {
     "slug": "ia-e-empregos-produtividade",
     "url": "blog/ia-e-empregos-produtividade/",
     "date": "2026-12-18",
