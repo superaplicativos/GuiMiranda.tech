@@ -1,5 +1,35 @@
 [
   {
+    "slug": "chatgpt-video-ao-vivo",
+    "url": "blog/chatgpt-video-ao-vivo/",
+    "date": "2026-12-20",
+    "updated": "2026-12-20",
+    "title": "ChatGPT com vídeo ao vivo: o que o GPT-Live-1.2 muda",
+    "description": "ChatGPT com vídeo ao vivo chegou: o GPT-Live-1.2 vê câmera e tela do celular enquanto conversa. Veja quem tem acesso, limites, LGPD e usos para empresas.",
+    "category": "Tecnologia e Produtividade",
+    "tags": [
+      "chatgpt com vídeo ao vivo",
+      "gpt-live-1.2",
+      "chatgpt compartilhar tela",
+      "chatgpt voz e vídeo",
+      "chatgpt câmera ao vivo",
+      "modo de voz do chatgpt",
+      "ia com visão em tempo real",
+      "chatgpt para empresas"
+    ],
+    "image": "img/blog/chatgpt-video-ao-vivo-hero.webp",
+    "og": "img/blog/og-chatgpt-video-ao-vivo.jpg",
+    "wordcount": 2493,
+    "readingtime": 11,
+    "trend": "hot",
+    "fontes": [
+      "Unite.AI (Jonas Reeve), OpenAI Launches GPT-Live-1.2 With Full-Duplex Video and API Access, 18/12/2026: https://www.unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access/",
+      "9to5Mac (Zac Hall), ChatGPT Voice on iPhone gets full-duplex video, 18/12/2026: https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+      "Android Headlines (Jean Leon), OpenAI Launches GPT-Live-1.2 to Bring Live Video and Screen Sharing to ChatGPT Voice, 18/12/2026: https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html",
+      "Skimwire (Sam Rivera), ChatGPT Voice Live Video and Screen Share: Setup and Catches, 18/12/2026: https://www.skimwire.com/chatgpt-voice-live-video-screen-sharing-how-to-use-catches/"
+    ]
+  },
+  {
     "slug": "criar-app-com-ia-lovable",
     "url": "blog/criar-app-com-ia-lovable/",
     "date": "2026-12-19",
